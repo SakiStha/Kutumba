@@ -38,3 +38,6 @@ ai/evaluation/reports/*.json
 .DS_Store
 .idea/
 .vscode/
+.venv*/
+*.bak
+*.tar.gz

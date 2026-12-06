@@ -204,7 +204,7 @@ Stored as native PostgreSQL enums, so the database itself rejects any other valu
 | Room type (`RoomType`) | `SINGLE`, `DOUBLE`, `TRIPLE`, `DORMITORY` |
 | Room status (`RoomStatus`) | `AVAILABLE`, `FULL`, `MAINTENANCE`, `CLOSED` |
 | Bed status (`BedStatus`) | `VACANT`, `OCCUPIED`, `RESERVED`, `OUT_OF_SERVICE` |
-| Complaint category (`ComplaintCategory`) | `WATER`, `ELECTRICITY`, `INTERNET`, `CLEANLINESS`, `FOOD`, `MAINTENANCE`, `SECURITY`, `NOISE`, `HARASSMENT`, `STAFF_BEHAVIOUR`, `OTHER` |
+| Complaint category (`ComplaintCategory`) | `WATER`, `ELECTRICITY`, `INTERNET`, `CLEANLINESS`, `FOOD`, `MAINTENANCE`, `SECURITY`, `NOISE`, `HARASSMENT`, `STAFF_BEHAVIOUR`, `MEDICAL`, `FEES_BILLING`, `ROOM_ALLOCATION`, `LEAVE_ATTENDANCE`, `OTHER` |
 | Complaint priority (`ComplaintPriority`) | `LOW`, `MEDIUM`, `HIGH`, `URGENT` |
 | Complaint status (`ComplaintStatus`) | `SUBMITTED`, `TRIAGED`, `IN_PROGRESS`, `RESOLVED`, `CLOSED`, `REJECTED` |
 | Department (`Department`) | `MAINTENANCE`, `HOUSEKEEPING`, `MESS`, `SECURITY`, `IT`, `ADMINISTRATION`, `WARDEN_OFFICE` |

@@ -146,6 +146,13 @@ function TriageDrawer({ id, onClose }: { id: string | null; onClose: () => void 
         <SkeletonLines lines={8} />
       ) : (
         <div className="space-y-7">
+          {c.student_name && (
+            <p className="text-ui text-mist">
+              Submitted by <span className="font-medium text-snow">{c.student_name}</span>
+              {c.student_code ? ` (${c.student_code})` : ""}
+              {c.student_room ? `, current room: ${c.student_room}` : ", no room assigned"}
+            </p>
+          )}
           <blockquote className="whitespace-pre-wrap rounded-panel border border-hairline bg-lake-900/60 p-4 text-body text-snow">
             {c.raw_text}
           </blockquote>
@@ -201,6 +208,8 @@ function Triage() {
   const columns: Column<Complaint>[] = [
     { key: "priority", header: "Priority", cell: (c) => (c.priority ? <EnumPill domain="priority" value={c.priority} /> : <Tag>Unsorted</Tag>) },
     { key: "report", header: "Report", cell: (c) => <span className="line-clamp-2 max-w-[52ch] text-snow">{c.summary ?? c.raw_text}</span> },
+    { key: "from", header: "From", cell: (c) => <span className="text-mist">{c.student_name ?? "—"}</span> },
+    { key: "room", header: "Room", cell: (c) => <span className="text-mist">{c.student_room ?? "—"}</span> },
     { key: "category", header: "Category", hideBelow: "md", cell: (c) => <span className="text-mist">{label(c.category)}</span> },
     { key: "department", header: "Sent to", hideBelow: "lg", cell: (c) => <span className="text-mist">{label(c.department)}</span> },
     { key: "filed", header: "Filed", hideBelow: "sm", cell: (c) => <span className="whitespace-nowrap text-mist">{timeAgo(c.created_at)}</span> },

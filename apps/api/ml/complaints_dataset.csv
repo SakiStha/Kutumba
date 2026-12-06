@@ -1,0 +1,1109 @@
+text,category,priority
+There is no water at all in the whole hostel since yesterday morning,WATER,HIGH
+Drinking water from the filter smells like sewage and two girls are vomiting,MEDICAL,URGENT
+A pipe burst on the second floor and water is flooding the rooms,WATER,URGENT
+The tap water is brown and people are getting sick after using it,MEDICAL,URGENT
+Water is pouring near the electric switchboard from a broken pipe,WATER,URGENT
+No drinking water anywhere in the building since last night,WATER,HIGH
+No water in the third floor bathrooms since morning,WATER,HIGH
+The drinking water purifier has stopped working for two days,WATER,MEDIUM
+Water supply stops before we can get ready for college every day,WATER,HIGH
+The overhead tank is leaking heavily and the water runs out by noon,WATER,MEDIUM
+The water filter is giving dirty water,WATER,MEDIUM
+Toilets cannot be flushed because there is no water on our floor,WATER,HIGH
+No hot water in the bathroom for the last few days,WATER,MEDIUM
+Water pressure in the shower is very low,WATER,MEDIUM
+The geyser takes very long and the water is only slightly warm,WATER,MEDIUM
+The bathroom tap keeps dripping and wasting water all night,WATER,MEDIUM
+Water comes only for a short time in the evening on our floor,WATER,MEDIUM
+The flush tank in the common toilet keeps running,WATER,MEDIUM
+Small drip from the wash basin tap in the corridor,WATER,LOW
+The water cooler could use a cleaner tray under it,WATER,LOW
+It would be nice to have one more drinking water point near the study room,WATER,LOW
+The tap handle in the washroom is a bit stiff to turn,WATER,LOW
+Water takes a few seconds longer than usual to turn warm,WATER,LOW
+Please put a sign showing the hot water timings,WATER,LOW
+Sparks are coming from the switchboard in my room,ELECTRICITY,URGENT
+There is a burning smell from the wiring in the corridor,ELECTRICITY,URGENT
+I got an electric shock while touching the geyser switch,ELECTRICITY,URGENT
+A live wire is hanging open near the staircase,ELECTRICITY,URGENT
+The socket caught fire when I plugged in my charger,ELECTRICITY,URGENT
+Smoke is coming out of the main electrical panel,ELECTRICITY,URGENT
+There has been no electricity on our floor since last evening,ELECTRICITY,HIGH
+Power keeps tripping every few minutes and we cannot study,ELECTRICITY,HIGH
+The inverter is not working so the whole block is dark at night,ELECTRICITY,HIGH
+All the plug points in my room have stopped working,ELECTRICITY,MEDIUM
+The staircase lights are all off and it is very dark,ELECTRICITY,HIGH
+Power cut in our wing for the whole day during exams,ELECTRICITY,HIGH
+The ceiling fan in my room is not working,ELECTRICITY,MEDIUM
+The tube light keeps flickering in room 204,ELECTRICITY,MEDIUM
+One socket near my bed does not charge anything,ELECTRICITY,MEDIUM
+The fan regulator is broken so the fan runs only on full speed,ELECTRICITY,MEDIUM
+The bathroom bulb has fused,ELECTRICITY,MEDIUM
+The exhaust fan in the washroom stopped working,ELECTRICITY,MEDIUM
+The fan makes a slight humming sound,ELECTRICITY,LOW
+Please add an extra charging point in the study room,ELECTRICITY,LOW
+The corridor light stays on during the day and wastes power,ELECTRICITY,LOW
+The switch cover in my room is a little loose but works fine,ELECTRICITY,LOW
+Could we get a brighter bulb above the study table,ELECTRICITY,LOW
+The doorbell light is not glowing,ELECTRICITY,LOW
+The internet is down in the whole hostel and our online exam is in one hour,INTERNET,HIGH
+Wifi is not working and I have an online interview this morning,INTERNET,HIGH
+No network at all and the assignment submission closes tonight,INTERNET,HIGH
+Our proctored test starts soon and the hostel wifi keeps disconnecting,INTERNET,HIGH
+The router is dead just before the online examination,INTERNET,HIGH
+Cannot connect to the internet and my exam form deadline is in two hours,INTERNET,HIGH
+Wifi has not worked for three days,INTERNET,HIGH
+There is no internet on the entire second floor,INTERNET,HIGH
+The connection drops every few minutes so online classes are impossible,INTERNET,HIGH
+The wifi password stopped working for everyone since Monday,INTERNET,HIGH
+The router on our floor is switched off and nobody can get online,INTERNET,HIGH
+Internet has been completely unavailable since yesterday,INTERNET,HIGH
+Wifi is very slow in the evenings,INTERNET,MEDIUM
+Signal is weak in the rooms at the end of the corridor,INTERNET,MEDIUM
+Videos keep buffering on the hostel network,INTERNET,MEDIUM
+My laptop gets disconnected from wifi now and then,INTERNET,MEDIUM
+Download speed is poor after 9 pm,INTERNET,MEDIUM
+The wifi login page takes a long time to open,INTERNET,MEDIUM
+Could you add a second router near the dining hall,INTERNET,LOW
+Please change the wifi network name so it is easier to find,INTERNET,LOW
+It would help to have the wifi password on the notice board,INTERNET,LOW
+Signal on the terrace is a bit weak,INTERNET,LOW
+Requesting faster wifi plan from next semester if possible,INTERNET,LOW
+The network is slightly slower than last month but usable,INTERNET,LOW
+Sewage is overflowing from the toilet into the corridor,CLEANLINESS,URGENT
+There is a dead rat rotting near the kitchen store and the smell is unbearable,CLEANLINESS,HIGH
+A snake was seen in the garbage heap beside our block,CLEANLINESS,URGENT
+The drain has overflowed and dirty water is entering the rooms,CLEANLINESS,URGENT
+Used sanitary waste and broken glass are scattered on the bathroom floor,CLEANLINESS,HIGH
+Toilet waste has backed up in every washroom on our floor,CLEANLINESS,HIGH
+The washrooms have not been cleaned for four days and they stink,CLEANLINESS,HIGH
+Garbage bins are overflowing and attracting flies everywhere,CLEANLINESS,HIGH
+There are cockroaches all over the rooms and bathrooms,CLEANLINESS,HIGH
+Rats are entering our room at night,CLEANLINESS,HIGH
+Bed bugs are biting several girls in the dormitory,CLEANLINESS,HIGH
+Stagnant water behind the building is breeding mosquitoes,CLEANLINESS,HIGH
+The corridor was not swept today or yesterday,CLEANLINESS,MEDIUM
+The dustbin on our floor needs to be emptied more often,CLEANLINESS,MEDIUM
+Hair is clogging the bathroom drain and water collects there,CLEANLINESS,MEDIUM
+The common room floor is sticky and dirty,CLEANLINESS,MEDIUM
+The washbasin area is full of stains and food bits,CLEANLINESS,MEDIUM
+There are a lot of cobwebs and dust in the study room,CLEANLINESS,MEDIUM
+The windows in the hallway look a bit dusty,CLEANLINESS,LOW
+Please place one more dustbin near the stairs,CLEANLINESS,LOW
+The mirror in the washroom could be wiped more often,CLEANLINESS,LOW
+Some dry leaves have collected in the courtyard,CLEANLINESS,LOW
+Could the cleaning be done a little earlier in the morning,CLEANLINESS,LOW
+The doormat at the entrance needs washing,CLEANLINESS,LOW
+Several students have food poisoning after dinner,MEDICAL,HIGH
+I found pieces of glass in the rice,FOOD,URGENT
+Many of us are vomiting after eating the lunch from the mess,MEDICAL,HIGH
+A student had a severe allergic reaction because peanuts were not mentioned,MEDICAL,URGENT
+There was a dead lizard in the curry,FOOD,URGENT
+The cooking gas is leaking in the mess kitchen,SECURITY,URGENT
+There was an insect in the dal today,FOOD,HIGH
+The food served last night was spoiled and smelled bad,FOOD,MEDIUM
+We were given stale rotis with fungus on them,FOOD,MEDIUM
+Hair has been found in the food several times this week,FOOD,HIGH
+Dinner ran out and many students got nothing to eat,FOOD,MEDIUM
+The milk served at breakfast was sour,FOOD,MEDIUM
+The food is often cold when we reach the mess,FOOD,MEDIUM
+The rice is undercooked most days,FOOD,MEDIUM
+Too much oil and chilli in the vegetables,FOOD,MEDIUM
+The same menu is repeated every day of the week,FOOD,MEDIUM
+Plates and spoons in the mess are not washed properly,FOOD,MEDIUM
+Breakfast is served late and we miss our first class,FOOD,MEDIUM
+Please add fruit to the breakfast menu,FOOD,LOW
+Could we have paneer more often on weekends,FOOD,LOW
+The tea is a little too sweet,FOOD,LOW
+Requesting a suggestion box for the mess menu,FOOD,LOW
+It would be nice to have pickle with lunch,FOOD,LOW
+Please display the weekly menu near the mess door,FOOD,LOW
+Part of the ceiling plaster fell on a bed,MAINTENANCE,URGENT
+The balcony railing is broken and about to fall,MAINTENANCE,URGENT
+I am locked inside the bathroom because the latch is jammed,MAINTENANCE,URGENT
+A window pane shattered and sharp glass is hanging over the bed,MAINTENANCE,URGENT
+The ceiling fan hook has come loose and the fan may fall,MAINTENANCE,URGENT
+A large crack has appeared in the wall and pieces are falling,MAINTENANCE,URGENT
+The room door lock is broken and cannot be closed,MAINTENANCE,HIGH
+Rain water is leaking through the roof onto our beds,MAINTENANCE,MEDIUM
+The bed frame has broken and I cannot sleep on it,MAINTENANCE,MEDIUM
+The only toilet on our floor has a broken door,MAINTENANCE,HIGH
+The window does not shut and cold air comes in all night,MAINTENANCE,MEDIUM
+The stair step is broken and someone could trip,MAINTENANCE,MEDIUM
+My cupboard door hinge is broken,MAINTENANCE,MEDIUM
+The study chair has a wobbly leg,MAINTENANCE,MEDIUM
+The drawer of my table is stuck,MAINTENANCE,MEDIUM
+The curtain rod has come off the wall,MAINTENANCE,MEDIUM
+The window mesh is torn,MAINTENANCE,MEDIUM
+The bathroom shelf is cracked,MAINTENANCE,MEDIUM
+The paint on my room wall is peeling,MAINTENANCE,LOW
+Requesting an extra hook behind the door,MAINTENANCE,LOW
+The door creaks when it opens,MAINTENANCE,LOW
+There are scratches on the study table,MAINTENANCE,LOW
+Could we get a new notice board for our floor,MAINTENANCE,LOW
+One tile in the corridor has a small chip,MAINTENANCE,LOW
+A stranger has entered the girls hostel and is roaming the corridor,SECURITY,URGENT
+Someone is trying to break into our room right now,SECURITY,URGENT
+A man climbed over the back wall at night,SECURITY,URGENT
+An unknown person with a knife is near the gate,SECURITY,URGENT
+Somebody was peeping into the bathroom through the ventilator,SECURITY,URGENT
+There is a fire in the store room and the emergency exit is locked,SECURITY,URGENT
+A man outside keeps following girls to the hostel gate,SECURITY,URGENT
+Intruder spotted on the terrace,SECURITY,URGENT
+My laptop was stolen from my room,SECURITY,HIGH
+Money is missing from my cupboard,SECURITY,HIGH
+The main gate is left open all night,SECURITY,HIGH
+There is no guard on duty after midnight,SECURITY,HIGH
+The CCTV cameras at the entrance are not working,SECURITY,HIGH
+Visitors are coming in without signing the register,SECURITY,HIGH
+Someone has been taking things from our rooms,SECURITY,HIGH
+The lock on the back gate is broken,SECURITY,HIGH
+The guard does not check identity cards properly,SECURITY,MEDIUM
+The light near the gate camera is dim,SECURITY,MEDIUM
+Delivery people wait inside the lobby instead of at the gate,SECURITY,MEDIUM
+My room key is lost and I need a replacement,SECURITY,MEDIUM
+The visitor register is often not available,SECURITY,MEDIUM
+Please provide lockers for valuables,SECURITY,LOW
+Could the gate timings be displayed clearly,SECURITY,LOW
+Suggest adding one more camera in the parking area,SECURITY,LOW
+A fight has broken out next door with loud screaming and things being thrown,NOISE,URGENT
+Someone is screaming for help in the next room,NOISE,URGENT
+Loud shouting and breaking sounds are coming from room 12 right now,NOISE,URGENT
+There is violent banging and crying from the floor above,NOISE,URGENT
+Girls are playing loud music every night and we cannot sleep during exams,NOISE,MEDIUM
+My roommate shouts on calls past 2 am every day,NOISE,MEDIUM
+Construction noise all night is making it impossible to rest,NOISE,MEDIUM
+A party with loud speakers is going on after midnight again,NOISE,MEDIUM
+Repeated noise from the next room even after many requests,NOISE,MEDIUM
+The generator noise is so loud that nobody can study,NOISE,MEDIUM
+People talk loudly in the corridor at night,NOISE,MEDIUM
+The television in the common room is too loud,NOISE,MEDIUM
+Doors are slammed early in the morning,NOISE,MEDIUM
+Someone practises singing during study hours,NOISE,MEDIUM
+Alarms from the next room ring for a long time,NOISE,MEDIUM
+The study room is noisy because of group chatting,NOISE,MEDIUM
+Chairs scraping on the floor above can be heard sometimes,NOISE,LOW
+Please remind everyone about quiet hours,NOISE,LOW
+Slight noise from the water pump in the morning,NOISE,LOW
+Footsteps in the corridor are a little loud,NOISE,LOW
+Could we have a silent zone sign near the study room,NOISE,LOW
+The window rattles softly when it is windy and makes noise,NOISE,LOW
+A senior is threatening to hurt me if I tell anyone,HARASSMENT,URGENT
+Someone is sending me threatening messages and I am scared,HARASSMENT,URGENT
+A staff member touched me inappropriately,HARASSMENT,URGENT
+I am being ragged by seniors every night and I feel unsafe,HARASSMENT,URGENT
+A girl in my room hit me and said she will do it again,HARASSMENT,URGENT
+Someone secretly recorded me while changing and is blackmailing me,HARASSMENT,URGENT
+I am being bullied so badly that I am afraid to go back to my room,HARASSMENT,URGENT
+A man keeps stalking me and waiting outside the hostel,HARASSMENT,URGENT
+They threatened to beat me up tonight,HARASSMENT,URGENT
+Seniors lock me out and force me to do things for them under threat,HARASSMENT,URGENT
+My roommates bully me every day,HARASSMENT,HIGH
+Some girls keep making fun of my body,HARASSMENT,HIGH
+I am being insulted because of my caste,HARASSMENT,HIGH
+A group is spreading false rumours about me to humiliate me,HARASSMENT,HIGH
+Seniors force juniors to wash their clothes,HARASSMENT,HIGH
+Someone keeps calling me from unknown numbers and saying dirty things,HARASSMENT,HIGH
+I am being mocked for my accent again and again,HARASSMENT,HIGH
+My things are damaged on purpose by girls who keep targeting me,HARASSMENT,HIGH
+bully problem,HARASSMENT,HIGH
+A resident keeps passing vulgar comments at me,HARASSMENT,HIGH
+The warden slapped a student,STAFF_BEHAVIOUR,URGENT
+The night guard was drunk and abusive at the gate,STAFF_BEHAVIOUR,URGENT
+A staff member threatened to throw me out at night,STAFF_BEHAVIOUR,URGENT
+The cook raised a knife while shouting at a student,STAFF_BEHAVIOUR,URGENT
+Staff refused to help when a girl had fainted,STAFF_BEHAVIOUR,URGENT
+A cleaner enters our rooms without knocking while we are changing,STAFF_BEHAVIOUR,HIGH
+The warden insults students in front of everyone,STAFF_BEHAVIOUR,HIGH
+The guard uses abusive language with us,STAFF_BEHAVIOUR,HIGH
+Mess staff shouted at me and called me names,STAFF_BEHAVIOUR,HIGH
+A staff member is asking for money to do repairs,STAFF_BEHAVIOUR,HIGH
+The caretaker opened my cupboard without permission,STAFF_BEHAVIOUR,HIGH
+The office staff are very rude when we ask questions,STAFF_BEHAVIOUR,MEDIUM
+The caretaker ignores our requests repeatedly,STAFF_BEHAVIOUR,MEDIUM
+The guard is often asleep or on his phone,STAFF_BEHAVIOUR,MEDIUM
+The cleaner leaves work half done and argues when asked,STAFF_BEHAVIOUR,MEDIUM
+The accountant is never at the desk during office hours,STAFF_BEHAVIOUR,MEDIUM
+Mess workers behave impatiently with students,STAFF_BEHAVIOUR,MEDIUM
+The receptionist did not inform me that my parents had called,STAFF_BEHAVIOUR,MEDIUM
+The staff could greet visitors more politely,STAFF_BEHAVIOUR,LOW
+The caretaker was a bit late to reply to my question,STAFF_BEHAVIOUR,LOW
+Please ask staff to wear name badges,STAFF_BEHAVIOUR,LOW
+The office helper seemed uninterested when I asked about a form,STAFF_BEHAVIOUR,LOW
+It would be good if staff announced their visiting time,STAFF_BEHAVIOUR,LOW
+A student has fainted and needs medical help immediately,MEDICAL,URGENT
+My roommate has very high fever and trouble breathing,MEDICAL,URGENT
+A girl is badly injured after falling and is bleeding,MEDICAL,URGENT
+Someone in our room says she wants to harm herself,MEDICAL,URGENT
+A stray dog bit a student in the compound,MEDICAL,URGENT
+The first aid box is empty and students are unwell,MEDICAL,HIGH
+My fee payment is not showing and I am being marked as a defaulter,FEES_BILLING,MEDIUM
+I need my hostel certificate for a deadline tomorrow,OTHER,MEDIUM
+My leave request is still pending and I travel tonight,LEAVE_ATTENDANCE,MEDIUM
+Monkeys keep entering through the balcony and snatching things,OTHER,HIGH
+I was charged twice for the mess fee,FEES_BILLING,MEDIUM
+I want to change my room next month,ROOM_ALLOCATION,MEDIUM
+The washing machine queue system is unfair,OTHER,MEDIUM
+My parcel has not been handed over to me,OTHER,MEDIUM
+My name is spelled wrong in the hostel records,OTHER,MEDIUM
+The invoice amount looks different from what I expected,FEES_BILLING,MEDIUM
+There is no space to dry clothes,OTHER,MEDIUM
+Can we have an indoor games corner,OTHER,LOW
+Requesting newspapers in the common room,OTHER,LOW
+Please allow slightly longer library hours in the hostel,OTHER,LOW
+It would be nice to have plants in the courtyard,OTHER,LOW
+Could we organise a cultural event this month,OTHER,LOW
+A suggestion to add a bicycle stand,OTHER,LOW
+sewage water is coming inside rooms from the bathroom drain right now,CLEANLINESS,URGENT
+There is a snake in the washroom!,CLEANLINESS,URGENT
+the whole ground floor is flooded with toilet waste and girls cannot get out of their rooms,CLEANLINESS,URGENT
+A swarm of bees has entered the washroom and one girl is already stung badly,MEDICAL,URGENT
+"strong poisonous smell from the cleaning chemicals, my roommate cant breathe",MEDICAL,URGENT
+A rat bit a girl while she was sleeping,MEDICAL,URGENT
+There is a dead rat near the kitchen store,CLEANLINESS,HIGH
+Sanitary waste and broken glass are lying in the washroom,CLEANLINESS,HIGH
+all toilets on our floor are choked and unusable,CLEANLINESS,HIGH
+rats running in the rooms every night,CLEANLINESS,HIGH
+cockroaches in the water storage area and in our food cupboards,CLEANLINESS,HIGH
+bedbugs!! many of us have bites all over,CLEANLINESS,HIGH
+"The drain outside is blocked and the stagnant water has mosquito larvae, two girls have fever",CLEANLINESS,HIGH
+used pads are overflowing from the bin and nobody has removed them for days,CLEANLINESS,HIGH
+washrooms for the whole floor have not been cleaned in a week and smell horrible,CLEANLINESS,HIGH
+broken bottle pieces on the stairs where girls walk barefoot,CLEANLINESS,HIGH
+Garbage has not been collected for five days and the whole building stinks,CLEANLINESS,HIGH
+Fungus is spreading on bathroom walls and several girls have skin infections,CLEANLINESS,HIGH
+there are maggots in the dustbin near the dining hall,CLEANLINESS,HIGH
+Pigeon droppings and feathers are inside the water tank area,CLEANLINESS,HIGH
+bathroom is very dirty today,CLEANLINESS,MEDIUM
+The toilet was not cleaned and there is a bad smell,CLEANLINESS,MEDIUM
+nobody swept our corridor,CLEANLINESS,MEDIUM
+washbasin is clogged with hair,CLEANLINESS,MEDIUM
+the dustbin is full since yesterday,CLEANLINESS,MEDIUM
+There are ants all over the pantry shelf,CLEANLINESS,MEDIUM
+"mosquitoes in the room, cant sleep",CLEANLINESS,MEDIUM
+The bathroom floor is slimy and slippery,CLEANLINESS,MEDIUM
+cleaner only mops the middle and leaves corners filthy,CLEANLINESS,MEDIUM
+toilet seat stains have not been scrubbed,CLEANLINESS,MEDIUM
+The common fridge smells rotten,CLEANLINESS,MEDIUM
+drain in bathroom is blocked and water stands for hours,CLEANLINESS,MEDIUM
+A few cockroaches seen in our washroom,CLEANLINESS,MEDIUM
+bad odour coming from the back side garbage point,CLEANLINESS,MEDIUM
+The study hall tables are covered with food wrappers,CLEANLINESS,MEDIUM
+bathroom bahut dirty hai please send someone,CLEANLINESS,MEDIUM
+The mirror and sink are covered in toothpaste and soap scum,CLEANLINESS,MEDIUM
+Our room was skipped during cleaning for the third time,CLEANLINESS,MEDIUM
+The stairs have mud all over after the rain,CLEANLINESS,MEDIUM
+washroom bin has no cover and it stinks,CLEANLINESS,MEDIUM
+lizards and cobwebs in the corner of the toilet,CLEANLINESS,MEDIUM
+The drying area floor is full of bird droppings,CLEANLINESS,MEDIUM
+toilets are dirtyy,CLEANLINESS,MEDIUM
+The shower cubicle has black mould on the tiles,CLEANLINESS,MEDIUM
+Corridor carpets are dusty and making people sneeze,CLEANLINESS,MEDIUM
+No soap or cleaning has been done in the common washroom,CLEANLINESS,MEDIUM
+The terrace has piles of old waste lying around,CLEANLINESS,MEDIUM
+Food leftovers are left in the sink every night and it smells,CLEANLINESS,MEDIUM
+the bathroom door area is always wet and muddy,CLEANLINESS,MEDIUM
+Please clean the fans when you get time,CLEANLINESS,LOW
+could we have an extra mop for our floor,CLEANLINESS,LOW
+The windows have a little dust,CLEANLINESS,LOW
+Requesting air freshener in the washroom,CLEANLINESS,LOW
+suggest cleaning the courtyard on sundays too,CLEANLINESS,LOW
+A few leaves on the front steps,CLEANLINESS,LOW
+It would be nice to have a separate bin for paper,CLEANLINESS,LOW
+the notice board glass has fingerprints,CLEANLINESS,LOW
+Can the sweeping be done after we leave for college,CLEANLINESS,LOW
+There is a small stain on the corridor wall,CLEANLINESS,LOW
+"no rats or anything, just asking for a bigger dustbin",CLEANLINESS,LOW
+The curtains in the common room could be washed sometime,CLEANLINESS,LOW
+There are sparks flying out of the plug when I switch it on,ELECTRICITY,URGENT
+smoke coming from the meter box near the entrance,ELECTRICITY,URGENT
+the wire of the geyser is melting and smells like burnt plastic,ELECTRICITY,URGENT
+naked wire touching the wet bathroom floor,ELECTRICITY,URGENT
+my friend got a shock from the iron box and her hand is numb,ELECTRICITY,URGENT
+The switchboard in room 8 just made a bang and caught fire,ELECTRICITY,URGENT
+sparking in the corridor socket again and again right now,ELECTRICITY,URGENT
+fan is giving out smoke!!,ELECTRICITY,URGENT
+"current is passing through the metal almirah, we felt a shock",ELECTRICITY,URGENT
+electrik wire broken and hanging in the passage where everyone walks,ELECTRICITY,URGENT
+The extension board is burning and the curtain is close to it,ELECTRICITY,URGENT
+Water is dripping into the tube light holder and it is crackling,ELECTRICITY,URGENT
+lights are gone on all floors from yesterday night,ELECTRICITY,HIGH
+Main fuse keeps blowing and the entire block goes dark,ELECTRICITY,HIGH
+The switchboard becomes very hot whenever anything is plugged in,ELECTRICITY,HIGH
+"no current in half the building, we cannot charge phones or study",ELECTRICITY,HIGH
+Power has been out in all rooms of our wing for six hours,ELECTRICITY,HIGH
+The generator failed and the stairs are pitch dark for everyone,ELECTRICITY,HIGH
+there is a buzzing sound and a warm smell from the corridor switch panel,ELECTRICITY,HIGH
+voltage keeps going up and down and two chargers got damaged in different rooms,ELECTRICITY,HIGH
+Entire third floor is without electricity since two days,ELECTRICITY,HIGH
+socket cover is missing and the inner wires are visible in the common room,ELECTRICITY,HIGH
+Every time it rains the walls near the switches give a mild tingling,ELECTRICITY,HIGH
+"fan not working in my room, very hot",ELECTRICITY,MEDIUM
+The light above my bed stopped working,ELECTRICITY,MEDIUM
+tubelight is blinking continously and hurting my eyes,ELECTRICITY,MEDIUM
+my plug point is dead,ELECTRICITY,MEDIUM
+Fan is rotating very slowly even at highest speed,ELECTRICITY,MEDIUM
+The geyser switch does not turn on,ELECTRICITY,MEDIUM
+study table lamp socket is not giving power,ELECTRICITY,MEDIUM
+"bulb in toilet is gone, have to use phone torch",ELECTRICITY,MEDIUM
+The switch for our fan is stuck,ELECTRICITY,MEDIUM
+The ceiling fan makes a loud clattering and keeps stopping,ELECTRICITY,MEDIUM
+Power trips in my room whenever the kettle is on,ELECTRICITY,MEDIUM
+corridor light near room 15 not working since a week,ELECTRICITY,MEDIUM
+exhaust fan in bathroom is dead and it gets very steamy,ELECTRICITY,MEDIUM
+Two of the four lights in the study hall are off,ELECTRICITY,MEDIUM
+fan regulatr broken,ELECTRICITY,MEDIUM
+The charging point works only if the plug is held at an angle,ELECTRICITY,MEDIUM
+Our room light turns off by itself sometimes,ELECTRICITY,MEDIUM
+the inverter backup lasts only ten minutes in our room,ELECTRICITY,MEDIUM
+Only one tube light works and it is too dim to read,ELECTRICITY,MEDIUM
+The balcony light switch does nothing,ELECTRICITY,MEDIUM
+Fan stopped in the middle of the night and has not started again,ELECTRICITY,MEDIUM
+Air cooler socket on our floor is not working,ELECTRICITY,MEDIUM
+fan is a bit noisy but working,ELECTRICITY,LOW
+Please give a multi plug in the common room,ELECTRICITY,LOW
+The switch plate has a small crack on the corner but nothing is exposed,ELECTRICITY,LOW
+Could we have warmer coloured bulbs,ELECTRICITY,LOW
+Would like a night lamp point near the bed,ELECTRICITY,LOW
+The study room could use one more table light,ELECTRICITY,LOW
+fan blades need dusting,ELECTRICITY,LOW
+"someone keeps leaving the corridor lights on, please put a reminder",ELECTRICITY,LOW
+The regulator knob has come off but the fan speed is fine,ELECTRICITY,LOW
+Requesting a USB charging socket if budget allows,ELECTRICITY,LOW
+"no problem with the power, only a suggestion to use LED bulbs",ELECTRICITY,LOW
+"There is no fire or sparking, I just want the old switch labels replaced",ELECTRICITY,LOW
+girls are fainting and vomiting after tonight's dinner,MEDICAL,URGENT
+I found a metal wire in my food and a girl has cut her mouth,FOOD,URGENT
+"my friend ate the sweet and her face is swelling, she cannot breathe properly",MEDICAL,URGENT
+"gas smell in the mess kitchen, very strong",SECURITY,URGENT
+There was rat poison kept open next to the vegetables being cooked now,FOOD,URGENT
+A girl is choking on a stone from the rice,MEDICAL,URGENT
+Many students have loose motion since eating lunch yesterday,MEDICAL,HIGH
+several of us got stomach infection from mess food,MEDICAL,HIGH
+Found a cockroach in the sambar,FOOD,HIGH
+there was a worm in my curd rice,FOOD,HIGH
+The paneer was rotten and smelled sour but was served to everyone,FOOD,HIGH
+No food was cooked for the whole hostel today,FOOD,HIGH
+expired packets of bread were given at breakfast,FOOD,HIGH
+Vegetables are being stored next to the toilet drain,FOOD,HIGH
+"fungus on the bread again, three girls ate it and feel sick",MEDICAL,HIGH
+kida in dal!! this is third time,FOOD,HIGH
+Meat served yesterday was clearly spoiled and half the table got ill,MEDICAL,HIGH
+The mess is using dirty tank water for cooking,FOOD,HIGH
+Cooking has stopped and there is no meal arrangement for all residents tonight,FOOD,HIGH
+dinner was tasteless and watery,FOOD,MEDIUM
+rice is half cooked,FOOD,MEDIUM
+too much salt in sabji today,FOOD,MEDIUM
+The chapatis are hard like paper,FOOD,MEDIUM
+breakfast gets over before 8 and late comers get nothing,FOOD,MEDIUM
+food quality has gone down this month,FOOD,MEDIUM
+the plates are greasy,FOOD,MEDIUM
+They keep serving the same aloo curry every day,FOOD,MEDIUM
+The dal is just water these days,FOOD,MEDIUM
+"quantity is very less, we stay hungry",FOOD,MEDIUM
+Lunch was delayed by an hour,FOOD,MEDIUM
+tea was cold and had no taste,FOOD,MEDIUM
+The vegetables are overcooked and mushy,FOOD,MEDIUM
+food is very oily and many do not like eating it,FOOD,MEDIUM
+Spoons are not enough and we wait to eat,FOOD,MEDIUM
+The menu says egg but it was not given,FOOD,MEDIUM
+khana thanda tha again,FOOD,MEDIUM
+The curd was a bit too sour to eat today,FOOD,MEDIUM
+Mess closes early so evening class students miss dinner,FOOD,MEDIUM
+Water jugs on the dining tables are not refilled during meals,FOOD,MEDIUM
+no vegetarian option was available at dinner,FOOD,MEDIUM
+The rice smelled slightly burnt,FOOD,MEDIUM
+Snacks are skipped most days even though they are on the menu,FOOD,MEDIUM
+The sambar is far too spicy for most of us,FOOD,MEDIUM
+Food is kept uncovered for long before serving,FOOD,MEDIUM
+Dinner portions have been cut without telling us,FOOD,MEDIUM
+the roti was burnt black,FOOD,MEDIUM
+Fruit given at breakfast was overripe,FOOD,MEDIUM
+mess food not good plz improve,FOOD,MEDIUM
+can we have dosa once a week,FOOD,LOW
+Please include more green vegetables,FOOD,LOW
+A suggestion to serve ice cream on festivals,FOOD,LOW
+less sugar in tea would be nice,FOOD,LOW
+Could dinner start fifteen minutes earlier,FOOD,LOW
+Requesting lemon pieces with lunch,FOOD,LOW
+It would be good to have a feedback book in the mess,FOOD,LOW
+can the menu be posted on the group,FOOD,LOW
+The salad could have more variety,FOOD,LOW
+would love momos sometime,FOOD,LOW
+"Food was fine, just suggesting a jam option at breakfast",FOOD,LOW
+Please keep napkins on the tables,FOOD,LOW
+my senior is hitting a girl in the next room right now,HARASSMENT,URGENT
+He is outside the gate again and says he will throw acid on me,HARASSMENT,URGENT
+They locked me in the bathroom and are threatening to beat me,HARASSMENT,URGENT
+someone said they will kill me if i complain,HARASSMENT,URGENT
+A girl pushed me down the stairs and says she will do it again tonight,HARASSMENT,URGENT
+seniors are forcing a first year to drink something and she is crying,HARASSMENT,URGENT
+My ex is waiting outside with a knife,HARASSMENT,URGENT
+he sent my private photos and says he will post them tonight unless i meet him,HARASSMENT,URGENT
+roomate slapped me and is blocking the door,HARASSMENT,URGENT
+A man is exposing himself outside our window right now,HARASSMENT,URGENT
+"Seniors are coming at midnight to rag us, they warned us, we are terrified",HARASSMENT,URGENT
+I am being touched without consent by a visitor who is still here,HARASSMENT,URGENT
+senoirs are buling me daily,HARASSMENT,HIGH
+my roommates make fun of me every day and i cry in the washroom,HARASSMENT,HIGH
+A girl keeps taking my photos without permission,HARASSMENT,HIGH
+I get dirty messages from an unknown number every night,HARASSMENT,HIGH
+seniors force us to introduce ourselves for hours and insult us,HARASSMENT,HIGH
+They have excluded me and spread rumours that are completely false,HARASSMENT,HIGH
+Someone has been following me to college and back for a week,HARASSMENT,HIGH
+A boy keeps waiting near the hostel and passing comments,HARASSMENT,HIGH
+someone posted my picture in a group with vulgar captions,HARASSMENT,HIGH
+I am being abused because of the region i come from,HARASSMENT,HIGH
+My roommate reads my messages and threatens to tell my parents lies,HARASSMENT,HIGH
+ragging is happening to juniors on the third floor,HARASSMENT,HIGH
+She mocks my religion in front of others again and again,HARASSMENT,HIGH
+seniors take money from juniors by scaring them,HARASSMENT,HIGH
+A group of girls corner me and call me names,HARASSMENT,HIGH
+I feel unsafe with my roommate because she keeps shouting at me and throwing my things,HARASSMENT,HIGH
+Someone leaves creepy notes under my door,HARASSMENT,HIGH
+they bully my friend about her weight every single day,HARASSMENT,HIGH
+A senior makes me do her assignments and warns me not to refuse,HARASSMENT,HIGH
+I was groped on the stairs last week and I am scared to report,HARASSMENT,HIGH
+A person keeps making fake accounts in my name to humiliate me,HARASSMENT,HIGH
+"harasment by a girl on our floor, she wont leave me alone",HARASSMENT,HIGH
+I keep getting mocked for stammering and i dont want to go to the mess now,HARASSMENT,HIGH
+A man calls my phone repeatedly and says he knows my room number,HARASSMENT,HIGH
+My things are hidden or torn on purpose to trouble me,HARASSMENT,HIGH
+Some seniors make juniors stand outside at night as punishment,HARASSMENT,HIGH
+A girl recorded me crying and is sharing the video,HARASSMENT,HIGH
+I am being pressured to send photos by someone from the coaching class,HARASSMENT,HIGH
+"roommate keeps insulting me and my family, it is getting too much",HARASSMENT,HIGH
+they dont let me sleep and tease me whole night,HARASSMENT,HIGH
+Someone wrote abusive words on my cupboard,HARASSMENT,HIGH
+A visitor made sexual comments at me near the gate,HARASSMENT,HIGH
+I am teased about my dark skin repeatedly by the same group,HARASSMENT,HIGH
+Seniors check our phones forcefully,HARASSMENT,HIGH
+net is down and my university exam starts in 20 minutes,INTERNET,URGENT
+wifi is completely dead in the whole hostel,INTERNET,HIGH
+No internet on any floor since two days and we have submissions,INTERNET,HIGH
+The entire building is offline and online classes are going on,INTERNET,HIGH
+the main router got switched off and nobody in hostel can connect,INTERNET,HIGH
+"whole hostel wifi gone, cant attend class",INTERNET,HIGH
+We have had no connectivity in any room for a week,INTERNET,HIGH
+"The broadband line seems cut, none of us can get online",INTERNET,HIGH
+net band cha since yesterday in all floors,INTERNET,HIGH
+None of the access points are showing up and project submissions are due,INTERNET,HIGH
+Wifi has been out across both wings during exam week,INTERNET,HIGH
+Our online lab sessions are impossible because the hostel network is fully down,INTERNET,HIGH
+wifi is soooo slow today,INTERNET,MEDIUM
+internet keeps disconnecting in my room,INTERNET,MEDIUM
+Cannot connect my laptop to the hostel network,INTERNET,MEDIUM
+The signal in room 310 is only one bar,INTERNET,MEDIUM
+video calls with parents keep freezing,INTERNET,MEDIUM
+wifi shows connected but nothing loads,INTERNET,MEDIUM
+The password is not being accepted on my phone,INTERNET,MEDIUM
+net speed very less at night,INTERNET,MEDIUM
+My online class lags and the audio breaks,INTERNET,MEDIUM
+router near our room blinks red and the signal is gone,INTERNET,MEDIUM
+Wifi works on the ground floor but not upstairs,INTERNET,MEDIUM
+it takes five minutes just to open one page,INTERNET,MEDIUM
+intenet very slow cant download notes,INTERNET,MEDIUM
+The network asks me to log in again every ten minutes,INTERNET,MEDIUM
+Wi-Fi not woking in the study hall,INTERNET,MEDIUM
+Uploading assignments fails halfway because the connection drops,INTERNET,MEDIUM
+"only some phones can connect, mine says authentication error",INTERNET,MEDIUM
+The speed drops badly when everyone is back from college,INTERNET,MEDIUM
+Internet was off for most of the afternoon in our wing,INTERNET,MEDIUM
+"hotspot is better than this wifi, please check it",INTERNET,MEDIUM
+The connection in the dining area does not work at all,INTERNET,MEDIUM
+college portal does not open on hostel wifi though other sites do,INTERNET,MEDIUM
+Ping is very high and calls get cut,INTERNET,MEDIUM
+Our floor router needs to be restarted many times a day,INTERNET,MEDIUM
+Cant stream lecture recordings without constant buffering,INTERNET,MEDIUM
+The wifi range does not reach the beds near the window,INTERNET,MEDIUM
+device limit reached error is coming even with one phone,INTERNET,MEDIUM
+The network name disappears for a few minutes every hour,INTERNET,MEDIUM
+wifi issue again in room 12,INTERNET,MEDIUM
+My connection has been unstable since the new router was fitted,INTERNET,MEDIUM
+Can't get an IP address on the hostel network,INTERNET,MEDIUM
+The internet is working but extremely slow for two days,INTERNET,MEDIUM
+Signal vanishes whenever the door is closed,INTERNET,MEDIUM
+email attachments wont send on this network,INTERNET,MEDIUM
+could the wifi password be shared by message,INTERNET,LOW
+please consider a faster plan next year,INTERNET,LOW
+A signal booster in the garden would be nice,INTERNET,LOW
+The wifi name is confusing with the neighbour's one,INTERNET,LOW
+Suggest putting the router a bit higher,INTERNET,LOW
+"internet is fine, just asking when the plan renews",INTERNET,LOW
+Can we have a LAN cable point in the study room someday,INTERNET,LOW
+The login page design is hard to read on small phones,INTERNET,LOW
+Requesting wifi coverage on the rooftop if possible,INTERNET,LOW
+Speed is slightly less on weekends but manageable,INTERNET,LOW
+It would be good to have a sheet explaining how to connect,INTERNET,LOW
+Could guests get a separate network,INTERNET,LOW
+"no urgent problem, the router light is just very bright at night",INTERNET,LOW
+the ceiling is cracking and pieces are falling right now,MAINTENANCE,URGENT
+fan fell from the ceiling,MAINTENANCE,URGENT
+"Girl stuck in the toilet, door jammed and she is panicking and cannot breathe well",MAINTENANCE,URGENT
+The balcony wall is leaning outward and girls are standing there,MAINTENANCE,URGENT
+A big glass door has cracked and is about to collapse on the walkway,MAINTENANCE,URGENT
+the iron almirah is tipping over onto the lower bunk,MAINTENANCE,URGENT
+stair railing came off and a girl nearly fell from second floor,MAINTENANCE,URGENT
+The lift is stuck between floors often and residents get trapped,MAINTENANCE,HIGH
+Bathroom door latch is broken so nobody can bathe privately,MAINTENANCE,HIGH
+Roof leaks so badly that three rooms cannot be used,MAINTENANCE,HIGH
+The only staircase has broken steps and many have slipped,MAINTENANCE,HIGH
+All toilet doors on our floor have no working locks,MAINTENANCE,HIGH
+A heavy window frame is loose and hangs above the entrance,MAINTENANCE,HIGH
+The water heater bracket is coming off the wall,MAINTENANCE,HIGH
+There is a deep crack in the pillar that is getting wider,MAINTENANCE,HIGH
+The upper bunk ladder is broken and a girl got hurt,MAINTENANCE,HIGH
+"our room door cannot be locked at all, anyone can walk in",MAINTENANCE,HIGH
+Wall plaster is falling in the study hall used by everyone,MAINTENANCE,HIGH
+roof leaks when it rains and my mattress gets wet,MAINTENANCE,MEDIUM
+my chair is broken,MAINTENANCE,MEDIUM
+The cupboard lock is jammed,MAINTENANCE,MEDIUM
+window glass has a crack,MAINTENANCE,MEDIUM
+bed makes noise and one support is bent,MAINTENANCE,MEDIUM
+The door handle came off,MAINTENANCE,MEDIUM
+table drawer wont open,MAINTENANCE,MEDIUM
+The window latch is broken and it bangs in the wind,MAINTENANCE,MEDIUM
+mattress is torn and springs are poking,MAINTENANCE,MEDIUM
+The shoe rack collapsed,MAINTENANCE,MEDIUM
+curtain rod fell down,MAINTENANCE,MEDIUM
+mosquito net on window has a big hole,MAINTENANCE,MEDIUM
+door is swollen and very hard to close,MAINTENANCE,MEDIUM
+The bathroom hook and shelf both broke,MAINTENANCE,MEDIUM
+one leg of study table is shorter now after breaking,MAINTENANCE,MEDIUM
+Seepage on the wall is damaging our books,MAINTENANCE,MEDIUM
+almirah door hanging by one hinge,MAINTENANCE,MEDIUM
+floor tiles are loose near my bed,MAINTENANCE,MEDIUM
+The clothes drying wire snapped,MAINTENANCE,MEDIUM
+The wash basin is cracked and wobbles,MAINTENANCE,MEDIUM
+windw not closing properly,MAINTENANCE,MEDIUM
+The flush handle is broken,MAINTENANCE,MEDIUM
+Notice board has come loose from the wall,MAINTENANCE,MEDIUM
+bathroom mirror broke last week and is still not replaced,MAINTENANCE,MEDIUM
+The common room sofa has a broken arm,MAINTENANCE,MEDIUM
+Our requested repair of the bed plank is still pending,MAINTENANCE,MEDIUM
+The gutter pipe is damaged and rain splashes into the room,MAINTENANCE,MEDIUM
+Ventilator pane is missing and rain comes in,MAINTENANCE,MEDIUM
+paint is fading in our room,MAINTENANCE,LOW
+Could you add one more shelf,MAINTENANCE,LOW
+the chair creaks a little,MAINTENANCE,LOW
+requesting a mirror inside the room,MAINTENANCE,LOW
+A small chip on the table corner,MAINTENANCE,LOW
+It would be nice to have hooks for bags,MAINTENANCE,LOW
+door stopper would be helpful,MAINTENANCE,LOW
+The drawer is slightly stiff but opens,MAINTENANCE,LOW
+Please repaint the room numbers,MAINTENANCE,LOW
+suggest adding a bench near the entrance,MAINTENANCE,LOW
+The cupboard could use new handles sometime,MAINTENANCE,LOW
+Can we shift the bed rest a few inches higher,MAINTENANCE,LOW
+"Loud crying and things smashing in room 6, sounds like someone is getting beaten",NOISE,URGENT
+there was a loud blast like sound downstairs and people are shouting,NOISE,URGENT
+I hear a girl begging someone to stop behind a locked door,NOISE,URGENT
+"violent fight going on above us right now, glass breaking",NOISE,URGENT
+A girl is banging her door and screaming that she is trapped,NOISE,URGENT
+The loud music goes on till 3am every night and many of us have exams,NOISE,MEDIUM
+Whole floor cannot sleep for a week because of all night drilling,NOISE,MEDIUM
+"generator runs all night next to our rooms, several girls have headaches",NOISE,MEDIUM
+"My neighbours party every night and refuse to stop, I have not slept in days",NOISE,MEDIUM
+Construction hammering during exam week is disturbing the entire hostel,NOISE,MEDIUM
+Loudspeaker outside blasts all night and nobody in the building can rest,NOISE,MEDIUM
+roommate talks on phone loudly at night,NOISE,MEDIUM
+too much noise in corridor,NOISE,MEDIUM
+the girls next door play songs very loud,NOISE,MEDIUM
+cant study because of shouting in common room,NOISE,MEDIUM
+TV volume is too high after 10,NOISE,MEDIUM
+someone keeps singing at midnight,NOISE,MEDIUM
+noisy neighbours again,NOISE,MEDIUM
+The study hall has people chatting all the time,NOISE,MEDIUM
+Doors banging at 5 in the morning wake everyone,NOISE,MEDIUM
+Alarm of next bed keeps ringing for ages,NOISE,MEDIUM
+so much noise cant concentrate,NOISE,MEDIUM
+People watch reels on speaker without earphones,NOISE,MEDIUM
+Girls laugh and shout on the stairs late night,NOISE,MEDIUM
+The water motor is very loud early morning,NOISE,MEDIUM
+my roomie keeps lights and music on while i sleep,NOISE,MEDIUM
+Dance practice in the room above shakes our ceiling,NOISE,MEDIUM
+kitchen vessels clanging very early disturbs sleep,NOISE,MEDIUM
+Group calls going on till late in our room,NOISE,MEDIUM
+The speaker in 204 is too loud,NOISE,MEDIUM
+bahut shor hai at night,NOISE,MEDIUM
+Visitors talking loudly near our window every evening,NOISE,MEDIUM
+There is constant dragging of furniture upstairs,NOISE,MEDIUM
+Someone plays guitar during quiet hours,NOISE,MEDIUM
+The cooler in the next room makes a loud rattling all night,NOISE,MEDIUM
+Birthday celebration was very loud past eleven,NOISE,MEDIUM
+The common area is used for video games with full volume,NOISE,MEDIUM
+loud gossip outside my door every night plz stop it,NOISE,MEDIUM
+The mess TV can be heard in the study room,NOISE,MEDIUM
+Video calls on speaker in the dorm disturb others,NOISE,MEDIUM
+Whistling and shouting from the balcony at night,NOISE,MEDIUM
+footsteps are a bit loud sometimes,NOISE,LOW
+please put up a quiet hours poster,NOISE,LOW
+Suggest rubber stoppers so doors close softly,NOISE,LOW
+The chairs make a squeak when moved,NOISE,LOW
+It would be nice to have a silent study corner,NOISE,LOW
+the clock in the common room ticks loudly,NOISE,LOW
+Could the morning bell be a little softer,NOISE,LOW
+Slight hum from the fridge near our room,NOISE,LOW
+Requesting felt pads under dining chairs,NOISE,LOW
+"noise is not a big issue, just a reminder would help",NOISE,LOW
+Can music practice have a fixed time slot,NOISE,LOW
+There is a faint sound from the pipes at night,NOISE,LOW
+my friend has taken many tablets and is not waking up,MEDICAL,URGENT
+i dont want to live anymore,MEDICAL,URGENT
+A girl on our floor cut herself and is bleeding,MEDICAL,URGENT
+she is standing on the terrace edge and saying she will jump,MEDICAL,URGENT
+I have been thinking about suicide and I am alone in my room,MEDICAL,URGENT
+my roomate messaged goodbye to everyone and locked herself in,MEDICAL,URGENT
+A student is having a seizure,MEDICAL,URGENT
+"girl unconscious in the washroom, please send help",MEDICAL,URGENT
+"chest pain and cant breathe, need a doctor now",MEDICAL,URGENT
+a dog has entered the building and is attacking people,OTHER,URGENT
+My friend keeps saying she wants to die and she has collected pills,MEDICAL,URGENT
+someone has very high fever and is not responding properly,MEDICAL,URGENT
+I want to hurt myself tonight,MEDICAL,URGENT
+"My friend has stopped eating and cries all day, she says nothing matters",MEDICAL,HIGH
+Many girls on our floor have fever and no doctor has been called,MEDICAL,HIGH
+I have been feeling hopeless for weeks and need to talk to a counsellor,MEDICAL,HIGH
+There is no first aid kit anywhere in the hostel,MEDICAL,HIGH
+stray dogs chase girls at the gate every evening,OTHER,HIGH
+My roommate has been very depressed and is not leaving the bed,MEDICAL,HIGH
+I am having panic attacks every night and need help,MEDICAL,HIGH
+Monkeys are attacking students in the balcony,OTHER,HIGH
+My fee is paid but I am told I will be removed from the hostel tomorrow,FEES_BILLING,HIGH
+Students are smoking inside the room and the others find it hard to breathe,OTHER,HIGH
+a girl on our floor has not returned since last night and is not answering calls,OTHER,HIGH
+I need medicine for my asthma and nobody can arrange transport,MEDICAL,HIGH
+My original documents submitted to the office are lost,OTHER,HIGH
+my fee receipt is not showing in the app,FEES_BILLING,MEDIUM
+leave application not approved yet,LEAVE_ATTENDANCE,MEDIUM
+The washing machine is always occupied by the same people,OTHER,MEDIUM
+My parcel is missing from the office desk,OTHER,MEDIUM
+wrong amount in my invoice,FEES_BILLING,MEDIUM
+I cannot log in to the hostel portal,OTHER,MEDIUM
+My roommate uses my things without asking,OTHER,MEDIUM
+The hostel certificate is taking too long,OTHER,MEDIUM
+My name is wrong on the ID card,OTHER,MEDIUM
+refund of caution deposit still pending,FEES_BILLING,MEDIUM
+The common room timing is too strict for students with late classes,OTHER,MEDIUM
+I was marked absent even though I was in my room,LEAVE_ATTENDANCE,MEDIUM
+deadline for fees is unclear and I got a late fine,FEES_BILLING,MEDIUM
+The laundry person returned the wrong clothes,OTHER,MEDIUM
+my room partner keeps inviting friends and there is no space,OTHER,MEDIUM
+Payment through the app failed but money was deducted,FEES_BILLING,MEDIUM
+The notice about the rule change reached us very late,OTHER,MEDIUM
+I was not given a receipt for cash payment,FEES_BILLING,MEDIUM
+Room allotment for next term is confusing,ROOM_ALLOCATION,MEDIUM
+The sick room is kept locked most of the time,MEDICAL,MEDIUM
+can we get a table tennis table,OTHER,LOW
+Please arrange newspapers daily,OTHER,LOW
+suggest a movie night on weekends,OTHER,LOW
+It would be nice to have a small library shelf,OTHER,LOW
+could we plant flowers near the entrance,OTHER,LOW
+Requesting a yoga session once a week,OTHER,LOW
+Please keep a calendar of holidays on the board,OTHER,LOW
+A cycle parking shed would help,OTHER,LOW
+can we decorate the corridor for the festival,OTHER,LOW
+Would like a lost and found box,OTHER,LOW
+Is it possible to extend gym hours,OTHER,LOW
+just a suggestion to have a student committee,OTHER,LOW
+"there is a man inside the second floor corridor, we locked ourselves in",SECURITY,URGENT
+Some boy jumped the wall and is hiding near the bathrooms,SECURITY,URGENT
+a stranger is knocking on our door at 1 am and wont leave,SECURITY,URGENT
+unknown guy on terrace right now,SECURITY,URGENT
+Someone is trying to force the window open from outside,SECURITY,URGENT
+A man with a rod is arguing at the gate and trying to get in,SECURITY,URGENT
+There is a person I dont know sitting in our room,SECURITY,URGENT
+strangr entred the hostel plz come fast,SECURITY,URGENT
+A group of men are banging on the main gate and shouting threats,SECURITY,URGENT
+I smell gas on the stairs and the whole floor is getting it,SECURITY,URGENT
+fire in the corridor!,SECURITY,URGENT
+Somebody is following a girl from the gate into the building now,SECURITY,URGENT
+The main entrance lock is broken,SECURITY,HIGH
+We saw a hole drilled in the changing room wall,SECURITY,HIGH
+My phone and cash were stolen last night,SECURITY,HIGH
+The CCTV has been dead for a week,SECURITY,HIGH
+No watchman at the gate for the whole night,SECURITY,HIGH
+Delivery boys are coming up to our floors without any check,SECURITY,HIGH
+a hidden camera like thing is there in the washroom vent,SECURITY,HIGH
+Outsiders have been seen on our floor twice this week,SECURITY,HIGH
+The back door stays unlocked and anyone can enter,SECURITY,HIGH
+Many girls have lost clothes and money from their rooms,SECURITY,HIGH
+A male visitor was found upstairs yesterday evening,SECURITY,HIGH
+The window grill on the ground floor is broken and someone could climb in,SECURITY,HIGH
+Unknown vehicles park by the gate and watch the girls,SECURITY,HIGH
+Someone has made a duplicate key to our room,SECURITY,HIGH
+I lost my room key,SECURITY,MEDIUM
+gate is closed late some nights,SECURITY,MEDIUM
+The visitor book is not being maintained,SECURITY,MEDIUM
+ID cards are not checked properly at the entrance,SECURITY,MEDIUM
+The parking light is off which makes the area dark,SECURITY,MEDIUM
+My umbrella went missing from the stand,SECURITY,MEDIUM
+The locker key does not work so my valuables stay outside,SECURITY,MEDIUM
+The intercom to the guard room is not working,SECURITY,MEDIUM
+Parcel deliveries are left unattended at the gate,SECURITY,MEDIUM
+Late entry is not being recorded properly,SECURITY,MEDIUM
+one of the two gate lights is fused,SECURITY,MEDIUM
+The camera in the back passage points the wrong way,SECURITY,MEDIUM
+Someone used my cupboard key without asking,SECURITY,MEDIUM
+The gate bell does not ring in the guard room,SECURITY,MEDIUM
+Our room lock is stiff and sometimes does not latch on first try,SECURITY,MEDIUM
+Shoes keep disappearing from outside the rooms,SECURITY,MEDIUM
+Visitors wait inside the corridor instead of the waiting area,SECURITY,MEDIUM
+The guard shift change leaves a short gap at the desk,SECURITY,MEDIUM
+Please provide a key holder at the desk,SECURITY,LOW
+Can we have a visitor waiting bench outside,SECURITY,LOW
+Suggest issuing new ID card covers,SECURITY,LOW
+Would be good to display the guard phone number,SECURITY,LOW
+Requesting a mirror near the gate so we can see vehicles,SECURITY,LOW
+It would help to have a self defence workshop,SECURITY,LOW
+could the gate timing board be repainted,SECURITY,LOW
+"There is no security problem, just asking about guest rules",SECURITY,LOW
+Can lockers be offered on rent next year,SECURITY,LOW
+suggest a monthly safety briefing,SECURITY,LOW
+The camera warning sticker is peeling off,SECURITY,LOW
+"no stranger or anything, only want the visiting hours changed",SECURITY,LOW
+the guard is drunk and trying to enter our floor,STAFF_BEHAVIOUR,URGENT
+The cook is beating a helper boy in the kitchen right now,STAFF_BEHAVIOUR,URGENT
+A male staff member has locked the office door with a girl inside,STAFF_BEHAVIOUR,URGENT
+warden grabbed a girl by the hair and is still shouting at her,STAFF_BEHAVIOUR,URGENT
+staff is refusing to open the gate for an ambulance,STAFF_BEHAVIOUR,URGENT
+A worker is threatening a student with a stick at this moment,STAFF_BEHAVIOUR,URGENT
+The caretaker is asking a girl to come alone to his room tonight and says she cannot refuse,STAFF_BEHAVIOUR,URGENT
+the guard stares at us and makes comments,STAFF_BEHAVIOUR,HIGH
+Warden abuses us with bad words,STAFF_BEHAVIOUR,HIGH
+A male worker walked into our room without knocking,STAFF_BEHAVIOUR,HIGH
+The caretaker demands cash to give our parcels,STAFF_BEHAVIOUR,HIGH
+cook shouted and humiliated a girl in front of everyone,STAFF_BEHAVIOUR,HIGH
+The night guard asks girls for their personal phone numbers,STAFF_BEHAVIOUR,HIGH
+A staff member took photos of students without asking,STAFF_BEHAVIOUR,HIGH
+The warden locked a student out at night as punishment,STAFF_BEHAVIOUR,HIGH
+Staff ignored a girl who was seriously unwell and told her to stop acting,STAFF_BEHAVIOUR,HIGH
+The plumber came into the bathroom area while girls were inside,STAFF_BEHAVIOUR,HIGH
+office staff asked for a bribe to process my certificate,STAFF_BEHAVIOUR,HIGH
+the guard sleeps drunk at the gate many nights,STAFF_BEHAVIOUR,HIGH
+A caretaker searches our bags and cupboards when we are away,STAFF_BEHAVIOUR,HIGH
+Mess worker makes inappropriate remarks to the girls,STAFF_BEHAVIOUR,HIGH
+warden threatens to call parents with false stories if we complain,STAFF_BEHAVIOUR,HIGH
+The helper shouted slurs at a student,STAFF_BEHAVIOUR,HIGH
+Staff member keeps messaging a student late at night,STAFF_BEHAVIOUR,HIGH
+the receptionist is very rude,STAFF_BEHAVIOUR,MEDIUM
+Caretaker never listens to our complaints,STAFF_BEHAVIOUR,MEDIUM
+cleaner argues whenever we ask her to do the work properly,STAFF_BEHAVIOUR,MEDIUM
+The guard is always busy on his phone,STAFF_BEHAVIOUR,MEDIUM
+office person told me to come back five times for one signature,STAFF_BEHAVIOUR,MEDIUM
+mess staff behave badly when asked for more food,STAFF_BEHAVIOUR,MEDIUM
+The warden is never available in the evening,STAFF_BEHAVIOUR,MEDIUM
+staff talk to us very roughly,STAFF_BEHAVIOUR,MEDIUM
+The electrician promised to come and never showed up or informed,STAFF_BEHAVIOUR,MEDIUM
+Accountant spoke impolitely when I asked about my receipt,STAFF_BEHAVIOUR,MEDIUM
+Cleaning lady skips our room and says it is not her job,STAFF_BEHAVIOUR,MEDIUM
+guard uncle gets angry for small things,STAFF_BEHAVIOUR,MEDIUM
+The staff did not pass on the message from my mother,STAFF_BEHAVIOUR,MEDIUM
+My query at the office was ignored while staff chatted among themselves,STAFF_BEHAVIOUR,MEDIUM
+warden did not respond to my application for a week,STAFF_BEHAVIOUR,MEDIUM
+The cook refuses to keep food for students coming late from lab,STAFF_BEHAVIOUR,MEDIUM
+Caretaker is partial and gives better rooms to some girls,STAFF_BEHAVIOUR,MEDIUM
+The worker left tools and mess behind after the repair and walked off,STAFF_BEHAVIOUR,MEDIUM
+staff behaviour is very bad nowadays,STAFF_BEHAVIOUR,MEDIUM
+The person at the desk made me wait while on a personal call,STAFF_BEHAVIOUR,MEDIUM
+They enter wrong attendance and refuse to check it,LEAVE_ATTENDANCE,MEDIUM
+The mess manager dismisses every suggestion rudely,STAFF_BEHAVIOUR,MEDIUM
+guard did not let my parents wait inside and spoke harshly,STAFF_BEHAVIOUR,MEDIUM
+Housekeeping staff come at odd times without telling us,STAFF_BEHAVIOUR,MEDIUM
+The new helper is careless with our belongings while cleaning,STAFF_BEHAVIOUR,MEDIUM
+The warden scolded the whole floor for one person's mistake,STAFF_BEHAVIOUR,MEDIUM
+staff could smile a bit more,STAFF_BEHAVIOUR,LOW
+please ask staff to wear uniforms,STAFF_BEHAVIOUR,LOW
+It would help if office staff shared their lunch timings,STAFF_BEHAVIOUR,LOW
+The caretaker was slightly late today,STAFF_BEHAVIOUR,LOW
+Could the warden hold a monthly meeting with us,STAFF_BEHAVIOUR,LOW
+suggest a thank you board for helpful staff,STAFF_BEHAVIOUR,LOW
+Requesting that staff knock a little louder,STAFF_BEHAVIOUR,LOW
+Can the office display who handles which work,STAFF_BEHAVIOUR,LOW
+The helper forgot to say the notice but told us later,STAFF_BEHAVIOUR,LOW
+"Staff are fine, only suggesting a name list at the desk",STAFF_BEHAVIOUR,LOW
+please introduce new workers to residents,STAFF_BEHAVIOUR,LOW
+water from the kitchen tap has a chemical smell and two of us feel dizzy after drinking it,MEDICAL,URGENT
+the pipe above the electric meter is spraying water right now,WATER,URGENT
+Girls got rashes and stomach cramps within an hour of drinking from the cooler today,MEDICAL,URGENT
+there is a dead bird inside the drinking water tank,WATER,URGENT
+flood in our room!! pipe broke and water is reaching the extension cord,WATER,URGENT
+The filter water looks greenish and my roommate is throwing up after drinking it,WATER,URGENT
+Water is gushing from the ceiling and the corridor lights are getting wet,WATER,URGENT
+someone saw worms coming out of the drinking tap and people already drank it this morning,WATER,URGENT
+no water since 2 days in whole building how are we supposed to manage,WATER,HIGH
+"The motor seems to have failed, not a single floor is getting water",WATER,HIGH
+Drinking water has been unavailable for the entire hostel since lunch,WATER,HIGH
+whole hostel has no water for bathing or toilets,WATER,HIGH
+the drinking water has a bad smell and looks cloudy,WATER,HIGH
+Our entire floor has had no water supply since last night,WATER,HIGH
+tank is empty again and nobody on any floor can use the washrooms,WATER,HIGH
+The water coming from the filter has small black particles in it,WATER,HIGH
+We have been buying bottled water for three days because the purifier is dead and there is no other source,WATER,HIGH
+no watr in any bathroom of the hostel pls do something fast,WATER,HIGH
+Yellowish water is coming in all the taps and several girls have stomach ache,MEDICAL,HIGH
+The water tank lid is broken open and insects are getting into our supply,WATER,HIGH
+the tap in our bathroom is leaking nonstop,WATER,MEDIUM
+Geyser on the second floor is not heating at all,WATER,MEDIUM
+"shower has barely any pressure, takes forever to wash hair",WATER,MEDIUM
+There is a leak under the wash basin and the floor stays wet,WATER,MEDIUM
+hot water gets over before half of us can bathe,WATER,MEDIUM
+Water supply is irregular in the mornings on the ground floor,WATER,MEDIUM
+the flush in the end toilet is not filling properly,WATER,MEDIUM
+pipe near the washroom is dripping and making a puddle,WATER,MEDIUM
+"geyser nt working since yesterday, bathing in cold water",WATER,MEDIUM
+The wash area tap broke off so we can only use one tap now,WATER,MEDIUM
+Water drains very slowly from the bathroom and the pipe seems to leak,WATER,MEDIUM
+Only a thin stream comes out of the third floor taps,WATER,MEDIUM
+my bathroom tap wont close fully and water keeps running,WATER,MEDIUM
+The cooler gives warm water even though it is switched on,WATER,MEDIUM
+There is a damp patch on the wall from a leaking water pipe,WATER,MEDIUM
+The mixer tap only gives cold water now,WATER,MEDIUM
+Water pump timing was changed and now it stops while we are still getting ready,WATER,MEDIUM
+"leakage in toilet pipe, water everywhere on floor",WATER,MEDIUM
+The drinking water dispenser button is stuck so filling takes very long,WATER,MEDIUM
+Hot water is not coming in the corner bathroom,WATER,MEDIUM
+The overhead tank overflows every morning and wets the back passage,WATER,MEDIUM
+the water purifier is working very slowly these days,WATER,MEDIUM
+one tap drips a little when closed,WATER,LOW
+Could the water cooler be placed closer to the study hall,WATER,LOW
+please put a mug holder near the washbasin,WATER,LOW
+It would help if the geyser timings were written on the door,WATER,LOW
+The shower head sprays a bit sideways,WATER,LOW
+Suggestion: keep a second bucket in each bathroom,WATER,LOW
+the tap in the garden area is slightly loose,WATER,LOW
+Can we have a notice before the tank is cleaned,WATER,LOW
+Water pressure is a tiny bit lower than usual but fine,WATER,LOW
+The steel plate under the cooler has some water marks,WATER,LOW
+Requesting a stool near the drinking water point,WATER,LOW
+"no issue with water now, just suggesting a tap for watering plants",WATER,LOW
+The washbasin tap handle is a little loose,WATER,LOW
+the cooler tap splashes a bit when you fill a bottle,WATER,LOW
+Shower head is slightly tilted to one side,WATER,LOW
+One tap in the row has a faded hot and cold mark,WATER,LOW
+the mug in our bathroom is cracked,WATER,LOW
+One of the extra decorative bulbs in the lobby is fused,ELECTRICITY,LOW
+"my fan makes a tiny tick now and then, still cools fine",ELECTRICITY,LOW
+The switch labels near the door have rubbed off,ELECTRICITY,LOW
+the study lamp shade is bent,ELECTRICITY,LOW
+Corridor tube light cover has yellowed,ELECTRICITY,LOW
+wifi takes a few extra seconds to connect in the morning,INTERNET,LOW
+The network name is spelled wrong,INTERNET,LOW
+"router cable is lying a bit untidy on the shelf, net works",INTERNET,LOW
+the printed wifi password slip on the board is torn,INTERNET,LOW
+There is some dust on top of the common room cupboard,CLEANLINESS,LOW
+the window sill has not been wiped this week,CLEANLINESS,LOW
+A few wrappers are lying near the garden bench,CLEANLINESS,LOW
+shoe rack area looks a bit untidy,CLEANLINESS,LOW
+the salad is usually just onion,FOOD,LOW
+Tea is served in cups that are quite small,FOOD,LOW
+we get the same fruit most mornings,FOOD,LOW
+the pickle jar runs out before the end of lunch sometimes,FOOD,LOW
+My drawer knob is missing but it still opens,MAINTENANCE,LOW
+The paint near the light has a small stain,MAINTENANCE,LOW
+one curtain hook is gone,MAINTENANCE,LOW
+the chair seat cover is faded,MAINTENANCE,LOW
+room number plate is hanging a bit crooked,MAINTENANCE,LOW
+The ink pad at the visitor desk is dry,SECURITY,LOW
+the gate timing sign is faded,SECURITY,LOW
+My key tag has come off,SECURITY,LOW
+the hinge of the common room door squeaks,NOISE,LOW
+The ceiling above us creaks with footsteps now and then,NOISE,LOW
+the dinner bell is a bit shrill,NOISE,LOW
+The man at the desk forgot to say good morning back,STAFF_BEHAVIOUR,LOW
+the helper took a while to find the register but was polite,STAFF_BEHAVIOUR,LOW
+Staff keep the office radio on while we fill forms,STAFF_BEHAVIOUR,LOW
+The clock in the lobby is five minutes slow,OTHER,LOW
+the notice board still shows last month's event,OTHER,LOW
+"only one iron table in the laundry area, sometimes we wait",OTHER,LOW
+The newspaper arrives a bit late,OTHER,LOW
+"The socket near the door is dead, no smell or sparks",ELECTRICITY,MEDIUM
+The tube light went out with a small pop and has not worked since,ELECTRICITY,MEDIUM
+"Power is gone only in my room, rest of the floor is fine",ELECTRICITY,MEDIUM
+Power is gone in every room on two floors and students cannot study,ELECTRICITY,HIGH
+The fire exit sign light is not glowing,ELECTRICITY,MEDIUM
+"No water in my bathroom, the one next door works",WATER,MEDIUM
+No water in any bathroom on all floors,WATER,HIGH
+"water is dripping slowly from the pipe right now, bucket is placed under it",WATER,MEDIUM
+The drinking water tastes slightly of chlorine today,WATER,MEDIUM
+The drinking water is muddy and everyone on our floor has stopped using it,WATER,HIGH
+My phone alone cannot connect to wifi right now,INTERNET,MEDIUM
+Nobody in any block can connect to wifi since last night,INTERNET,HIGH
+"wifi is down in my room right now, it works downstairs",INTERNET,MEDIUM
+"One toilet is blocked, the others on the floor work",CLEANLINESS,MEDIUM
+Every toilet on the floor is blocked and we have none to use,CLEANLINESS,HIGH
+I saw one rat near the bins outside,CLEANLINESS,MEDIUM
+Rats have got into the food store and the rooms,CLEANLINESS,HIGH
+"The dustbin is smelling right now, needs emptying",CLEANLINESS,MEDIUM
+Used pads and waste are lying open in all the washrooms,CLEANLINESS,HIGH
+My plate had a greasy mark today,FOOD,MEDIUM
+"Insects keep turning up in the rice, third time this week",FOOD,HIGH
+The curry was too salty and many girls left it,FOOD,MEDIUM
+Several girls have had stomach pain since eating the curry,MEDICAL,HIGH
+the gas stove in the mess is slow so lunch is getting late,FOOD,MEDIUM
+Lunch is not ready yet and we are waiting right now,FOOD,MEDIUM
+The latch on my cupboard is broken,MAINTENANCE,MEDIUM
+The latch on the bathroom everyone uses is broken so there is no privacy,MAINTENANCE,HIGH
+The window glass has a small crack but is firm in the frame,MAINTENANCE,MEDIUM
+Main door of the block does not lock at all,MAINTENANCE,HIGH
+I am locked out of my own cupboard right now,MAINTENANCE,MEDIUM
+"One stair light cover fell, nothing broken or exposed",MAINTENANCE,MEDIUM
+The camera in the cycle shed is a bit blurry,SECURITY,MEDIUM
+All the cameras at the entrance have stopped recording,SECURITY,HIGH
+The guard was five minutes late opening the gate,SECURITY,MEDIUM
+There was nobody guarding the gate the whole night,SECURITY,HIGH
+my friend is waiting at the gate right now and the guard wants her ID,SECURITY,MEDIUM
+I misplaced my wallet somewhere in the common room,SECURITY,MEDIUM
+Cash has been stolen from three rooms this month,SECURITY,HIGH
+Girls next door are being loud right now and I am trying to sleep,NOISE,MEDIUM
+Someone is shouting happily at a cricket match in the common room,NOISE,MEDIUM
+The fire drill bell test was very loud this afternoon,NOISE,MEDIUM
+The warden was not in the office when I went just now,STAFF_BEHAVIOUR,MEDIUM
+The guard spoke sharply to me once when I came in late,STAFF_BEHAVIOUR,MEDIUM
+The guard insults girls every time they come in,STAFF_BEHAVIOUR,HIGH
+A male worker keeps coming to our floor without telling anyone,STAFF_BEHAVIOUR,HIGH
+My roommate and I had an argument and she was rude once,HARASSMENT,MEDIUM
+My roommate is rude and humiliates me every single day,HARASSMENT,HIGH
+The same girls keep blocking my way and laughing at me,HARASSMENT,HIGH
+My fee receipt is needed today and the office has not given it,FEES_BILLING,MEDIUM
+I have a mild headache and want to know where the medicine box is,MEDICAL,MEDIUM
+Many of us have had high fever this week and there is no doctor visit,MEDICAL,HIGH
+The washing machine is leaking a little right now,OTHER,MEDIUM
+My friend has been crying for days and has stopped going to class,MEDICAL,HIGH
+The switchboard gives small shocks when touched with wet hands sometimes,ELECTRICITY,HIGH
+"The geyser is leaking water close to its wiring, switched off for now",WATER,HIGH
+A big piece of plaster fell in the corridor yesterday and more is loose,MAINTENANCE,HIGH
+A man has been seen watching the hostel windows on several evenings,SECURITY,HIGH
+Someone took my photo without asking and refuses to delete it,HARASSMENT,HIGH
+The drain smell is in the whole building and girls feel nauseous,CLEANLINESS,HIGH
+i have a cold and sore throat since two days,MEDICAL,MEDIUM
+my periods cramps are bad and i need a hot water bag,MEDICAL,MEDIUM
+She has been coughing all week and should see a doctor,MEDICAL,MEDIUM
+"I sprained my ankle on the way back, it is swollen a bit",MEDICAL,MEDIUM
+need to visit the clinic for my skin allergy,MEDICAL,MEDIUM
+my roommate has a stomach ache since morning,MEDICAL,MEDIUM
+"I feel weak and dizzy, haven't been well since yesterday",MEDICAL,MEDIUM
+"toothache is troubling me, is there a dentist nearby",MEDICAL,MEDIUM
+"my eyes are red and itchy, maybe an infection",MEDICAL,MEDIUM
+A girl in room 7 has mild fever,MEDICAL,MEDIUM
+I need someone to take me for a health checkup,MEDICAL,MEDIUM
+"migraine again, need to rest and get medicine",MEDICAL,MEDIUM
+my friend has had high fever for three days and it is not coming down,MEDICAL,HIGH
+She keeps vomiting since last night and cannot keep water down,MEDICAL,HIGH
+a girl has been fainting repeatedly this week,MEDICAL,HIGH
+I think my wound is infected and it is getting worse,MEDICAL,HIGH
+my roommate is not breathing properly and her lips look blue,MEDICAL,URGENT
+she fell from the stairs and cannot move her neck,MEDICAL,URGENT
+a girl is bleeding heavily and it wont stop,MEDICAL,URGENT
+my friend just passed out in the bathroom and is not responding,MEDICAL,URGENT
+the kitchen has caught fire,SECURITY,URGENT
+flames coming out of the store room,SECURITY,URGENT
+there is fire near the gas cylinders,SECURITY,URGENT
+smoke is filling the second floor and we dont know from where,SECURITY,URGENT
+curtain in the common room is burning,SECURITY,URGENT
+fire in the mess!! everyone is running,SECURITY,URGENT
+something is on fire behind the building,SECURITY,URGENT
+the dustbin caught fire and it is spreading to the wall,SECURITY,URGENT
+aag lagyo kitchen ma,SECURITY,URGENT
+room 14 is on fire please come now,SECURITY,URGENT
+the whole staircase is full of smoke,SECURITY,URGENT
+a heater started a fire and the bed is burning,SECURITY,URGENT
+the fire alarm system has not been working for weeks,SECURITY,HIGH
+there is no working fire extinguisher on any floor,SECURITY,HIGH
+the fire exit is blocked with old furniture,SECURITY,HIGH
+the fire extinguisher label has faded,SECURITY,LOW
+the fire safety poster is torn,SECURITY,LOW
+could we get a talk about fire safety sometime,SECURITY,LOW
+my hostel fee was deducted two times,FEES_BILLING,MEDIUM
+I paid last week but it still shows as due,FEES_BILLING,MEDIUM
+the bill has an extra charge I do not understand,FEES_BILLING,MEDIUM
+no receipt was given after i paid cash,FEES_BILLING,MEDIUM
+late fine added even though i paid on time,FEES_BILLING,MEDIUM
+refund of my security deposit has not come,FEES_BILLING,MEDIUM
+esewa payment went through but the portal says unpaid,FEES_BILLING,MEDIUM
+the mess charge is added for days i was at home,FEES_BILLING,MEDIUM
+amount on my invoice does not match the fee structure,FEES_BILLING,MEDIUM
+khalti se paisa kat gaya but fee still pending,FEES_BILLING,MEDIUM
+i was billed for a double room while i stay in a triple,FEES_BILLING,MEDIUM
+scholarship discount is missing from this month bill,FEES_BILLING,MEDIUM
+my parents received a reminder for fees already paid,FEES_BILLING,MEDIUM
+the receipt shows another student's name,FEES_BILLING,MEDIUM
+I was overcharged for electricity this month,FEES_BILLING,MEDIUM
+payment history is not updating,FEES_BILLING,MEDIUM
+they have charged laundry fee which I never used,FEES_BILLING,MEDIUM
+advance paid last term is not adjusted,FEES_BILLING,MEDIUM
+the due date on the invoice is wrong,FEES_BILLING,MEDIUM
+fee ko receipt aajasamma ayena,FEES_BILLING,MEDIUM
+bank transfer done but accountant says not received,FEES_BILLING,MEDIUM
+two invoices were generated for the same month,FEES_BILLING,MEDIUM
+the admission charge was billed again,FEES_BILLING,MEDIUM
+balance amount is showing wrong after part payment,FEES_BILLING,MEDIUM
+can fees reminders be sent a few days earlier,FEES_BILLING,LOW
+I would like a yearly statement of what I have paid,FEES_BILLING,LOW
+the invoice pdf font is very small,FEES_BILLING,LOW
+is it possible to pay fees in two installments next term,FEES_BILLING,LOW
+please show the fee breakup on the receipt,FEES_BILLING,LOW
+can we get an email copy of receipts,FEES_BILLING,LOW
+many of us were charged twice this month,FEES_BILLING,HIGH
+i am told i must leave tomorrow for unpaid fees that i already paid,FEES_BILLING,HIGH
+everyone's account is showing wrong dues since the system update,FEES_BILLING,HIGH
+I was given a different room from the one I booked,ROOM_ALLOCATION,MEDIUM
+the portal shows me in the wrong bed number,ROOM_ALLOCATION,MEDIUM
+two of us have been assigned the same bed,ROOM_ALLOCATION,MEDIUM
+i requested a room change last month with no answer,ROOM_ALLOCATION,MEDIUM
+my roommate allocation is not what was promised,ROOM_ALLOCATION,MEDIUM
+I paid for a double sharing but was put in a dormitory,ROOM_ALLOCATION,MEDIUM
+please move me to the ground floor because climbing is hard for my knee,ROOM_ALLOCATION,MEDIUM
+my name is listed against a room I have never stayed in,ROOM_ALLOCATION,MEDIUM
+the new girl was put in our room which is already full,ROOM_ALLOCATION,MEDIUM
+"I want to shift in with my batchmate next semester, how to apply",ROOM_ALLOCATION,MEDIUM
+room change request rejected without reason,ROOM_ALLOCATION,MEDIUM
+still waiting for a bed to be allotted,ROOM_ALLOCATION,MEDIUM
+bed assignment chart is wrong,ROOM_ALLOCATION,MEDIUM
+mero room change ko application ko k bhayo,ROOM_ALLOCATION,MEDIUM
+I was moved to another room without being told,ROOM_ALLOCATION,MEDIUM
+the vacant bed was given to someone else though i applied first,ROOM_ALLOCATION,MEDIUM
+my allotted room is closed for repair and no other room given,ROOM_ALLOCATION,MEDIUM
+system says i have no room but i am staying in 203,ROOM_ALLOCATION,MEDIUM
+I got an upper bunk although i asked for lower,ROOM_ALLOCATION,MEDIUM
+"want to switch rooms, my timings and my roommate's dont match",ROOM_ALLOCATION,MEDIUM
+the room list for next session has left out my name,ROOM_ALLOCATION,MEDIUM
+wrong block has been mentioned in my allocation,ROOM_ALLOCATION,MEDIUM
+i cancelled my room change but they are still shifting me,ROOM_ALLOCATION,MEDIUM
+need a single room as promised at admission,ROOM_ALLOCATION,MEDIUM
+can I know when room preferences open for next year,ROOM_ALLOCATION,LOW
+would love a window side bed if one gets free,ROOM_ALLOCATION,LOW
+is it possible to choose roommates for next term,ROOM_ALLOCATION,LOW
+several new students have no rooms and are sleeping in the common room,ROOM_ALLOCATION,HIGH
+I have no bed tonight because my room was given away,ROOM_ALLOCATION,HIGH
+my leave application has been pending for a week,LEAVE_ATTENDANCE,MEDIUM
+i was marked absent although i was present at night roll call,LEAVE_ATTENDANCE,MEDIUM
+leave got rejected without giving any reason,LEAVE_ATTENDANCE,MEDIUM
+attendance record shows wrong dates,LEAVE_ATTENDANCE,MEDIUM
+I applied for home visit leave and nobody has approved it,LEAVE_ATTENDANCE,MEDIUM
+the system still shows me on leave after I returned,LEAVE_ATTENDANCE,MEDIUM
+my medical leave is not counted,LEAVE_ATTENDANCE,MEDIUM
+"cannot submit the leave form, it gives an error",LEAVE_ATTENDANCE,MEDIUM
+late entry marked even though I came before the gate time,LEAVE_ATTENDANCE,MEDIUM
+the warden has not signed my leave,LEAVE_ATTENDANCE,MEDIUM
+chutti approve bhayena ajhai,LEAVE_ATTENDANCE,MEDIUM
+my attendance percentage is calculated wrongly,LEAVE_ATTENDANCE,MEDIUM
+leave dates were recorded incorrectly,LEAVE_ATTENDANCE,MEDIUM
+i need to extend my leave and there is no option,LEAVE_ATTENDANCE,MEDIUM
+night attendance missed my name again,LEAVE_ATTENDANCE,MEDIUM
+my approved leave is showing as cancelled,LEAVE_ATTENDANCE,MEDIUM
+parents confirmation for leave not recorded,LEAVE_ATTENDANCE,MEDIUM
+i was fined for absence during approved leave,LEAVE_ATTENDANCE,MEDIUM
+the gate register does not show that I came back,LEAVE_ATTENDANCE,MEDIUM
+leave request disappeared from my dashboard,LEAVE_ATTENDANCE,MEDIUM
+how do i correct attendance for last tuesday,LEAVE_ATTENDANCE,MEDIUM
+emergency leave request not looked at yet,LEAVE_ATTENDANCE,MEDIUM
+my weekend leave is stuck in pending,LEAVE_ATTENDANCE,MEDIUM
+roll call was taken early and i got marked absent,LEAVE_ATTENDANCE,MEDIUM
+can the leave form have a place for notes,LEAVE_ATTENDANCE,LOW
+please send a message when leave is approved,LEAVE_ATTENDANCE,LOW
+it would help to see my past leaves in one list,LEAVE_ATTENDANCE,LOW
+can attendance be shown month wise,LEAVE_ATTENDANCE,LOW
+my leave for a family emergency is not approved and my bus is in two hours,LEAVE_ATTENDANCE,HIGH
+the attendance of the whole floor was wiped,LEAVE_ATTENDANCE,HIGH

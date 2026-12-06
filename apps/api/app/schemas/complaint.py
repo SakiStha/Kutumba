@@ -47,6 +47,10 @@ class ComplaintOut(ORMModel):
     overridden_fields: list[str] | None = None
     created_at: datetime
     resolved_at: datetime | None = None
+    # Filled by the server for warden and super admin only.
+    student_name: str | None = None
+    student_code: str | None = None
+    student_room: str | None = None
 
 
 class ComplaintDetailOut(ComplaintOut):

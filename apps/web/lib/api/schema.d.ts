@@ -1436,7 +1436,7 @@ export interface components {
          * ComplaintCategory
          * @enum {string}
          */
-        ComplaintCategory: "WATER" | "ELECTRICITY" | "INTERNET" | "CLEANLINESS" | "FOOD" | "MAINTENANCE" | "SECURITY" | "NOISE" | "HARASSMENT" | "STAFF_BEHAVIOUR" | "OTHER";
+        ComplaintCategory: "WATER" | "ELECTRICITY" | "INTERNET" | "CLEANLINESS" | "FOOD" | "MAINTENANCE" | "SECURITY" | "NOISE" | "HARASSMENT" | "STAFF_BEHAVIOUR" | "MEDICAL" | "FEES_BILLING" | "ROOM_ALLOCATION" | "LEAVE_ATTENDANCE" | "OTHER";
         /** ComplaintCreate */
         ComplaintCreate: {
             /**
@@ -1447,6 +1447,9 @@ export interface components {
         };
         /** ComplaintDetailOut */
         ComplaintDetailOut: {
+            student_name?: string | null;
+            student_code?: string | null;
+            student_room?: string | null;
             /**
              * Id
              * Format: uuid
@@ -1475,6 +1478,9 @@ export interface components {
         };
         /** ComplaintOut */
         ComplaintOut: {
+            student_name?: string | null;
+            student_code?: string | null;
+            student_room?: string | null;
             /**
              * Id
              * Format: uuid

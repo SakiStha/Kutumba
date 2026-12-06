@@ -8,8 +8,9 @@ from sqlalchemy import func, select
 from app.api.deps import CurrentUser, SessionDep, require_roles
 from app.core.errors import PermissionDeniedError
 from app.models.complaint import Complaint
-from app.models.enums import ComplaintStatus, UserRole
-from app.models.user import Student
+from app.models.enums import AssignmentStatus, ComplaintStatus, UserRole
+from app.models.hostel import Bed, BedAssignment, Block, Room
+from app.models.user import Student, User
 from app.schemas.common import Page
 from app.schemas.complaint import (
     ComplaintCreate,
@@ -29,6 +30,36 @@ async def _student_id_of(session, user) -> uuid.UUID | None:  # type: ignore[no-
     return (
         await session.execute(select(Student.id).where(Student.user_id == user.id))
     ).scalar_one_or_none()
+
+
+# Names are sensitive: only these roles receive them from the server.
+NAME_VIEWERS = (UserRole.WARDEN, UserRole.SUPER_ADMIN)
+
+
+async def _add_senders(session, user, pairs) -> None:  # type: ignore[no-untyped-def]
+    """pairs: (response object, student_id)."""
+    if user.role not in NAME_VIEWERS or not pairs:
+        return
+    rows = await session.execute(
+        select(Student.id, User.full_name, Student.student_code)
+        .join(User, User.id == Student.user_id)
+        .where(Student.id.in_({student_id for _, student_id in pairs}))
+    )
+    senders = {row.id: (row.full_name, row.student_code) for row in rows}
+    assignments = await session.execute(
+        select(BedAssignment.student_id, Block.name, Room.room_number)
+        .join(Bed, Bed.id == BedAssignment.bed_id)
+        .join(Room, Room.id == Bed.room_id)
+        .join(Block, Block.id == Room.block_id)
+        .where(
+            BedAssignment.student_id.in_(senders),
+            BedAssignment.status == AssignmentStatus.ACTIVE,
+        )
+    )
+    rooms = {row.student_id: f"{row.name}, room {row.room_number}" for row in assignments}
+    for out, student_id in pairs:
+        out.student_name, out.student_code = senders.get(student_id, (None, None))
+        out.student_room = rooms.get(student_id)
 
 
 @router.post("", response_model=ComplaintOut, status_code=status.HTTP_201_CREATED)
@@ -86,8 +117,10 @@ async def list_complaints(
         .scalars()
         .all()
     )
+    items = [ComplaintOut.model_validate(r) for r in rows]
+    await _add_senders(session, user, [(o, r.student_id) for o, r in zip(items, rows)])
     return Page(
-        items=[ComplaintOut.model_validate(r) for r in rows],
+        items=items,
         total=int(total),
         limit=limit,
         offset=offset,
@@ -104,6 +137,7 @@ async def get_complaint(
     )
     latest = complaint.analyses[0] if complaint.analyses else None
     out = ComplaintDetailOut.model_validate(complaint)
+    await _add_senders(session, user, [(out, complaint.student_id)])
     if latest is not None:
         from app.schemas.complaint import ComplaintAIOut
 

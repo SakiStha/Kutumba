@@ -9,7 +9,7 @@ from __future__ import annotations
 import uuid
 
 from app.ai.providers.registry import ai_is_available, get_llm_provider
-from app.ai.services.classification import ComplaintAnalysisService
+from app.ai.services.local_classification import LocalComplaintAnalysisService
 from app.core.db import AsyncSessionLocal
 from app.core.logging import get_logger
 from app.models.complaint import Complaint
@@ -25,7 +25,7 @@ async def _analyse(complaint_id: uuid.UUID) -> str:
         if complaint is None:
             return "not_found"
 
-        service = ComplaintAnalysisService(get_llm_provider())
+        service = LocalComplaintAnalysisService()
         analysis = await service.analyse(
             session=session, complaint_id=complaint.id, complaint_text=complaint.raw_text
         )
@@ -47,11 +47,6 @@ async def _analyse(complaint_id: uuid.UUID) -> str:
     retry_jitter=True,
 )
 def analyse_complaint_task(self, complaint_id: str) -> str:  # type: ignore[no-untyped-def]
-    if not ai_is_available():
-        # Not an error: the system is designed to keep working without AI.
-        log.warning("ai_unavailable_skipping_analysis", complaint_id=complaint_id)
-        return "skipped_ai_unavailable"
-
     log.info("analysing_complaint", complaint_id=complaint_id)
     return run_async(_analyse(uuid.UUID(complaint_id)))
 

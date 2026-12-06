@@ -35,6 +35,10 @@ dependencies = [
   "openpyxl>=3.1",
   "reportlab>=4.2",
   "uharfbuzz>=0.39",
+  # Local complaint classification. Saved models need the same scikit-learn
+  # version they were trained with: retrain after changing it.
+  "scikit-learn>=1.9,<2",
+  "joblib>=1.6,<2",
 ]
 
 [project.optional-dependencies]

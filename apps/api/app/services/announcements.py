@@ -1,3 +1,4 @@
+
 """Announcements: who can see them, and notifying their audience.
 
 An announcement is notified once, when it becomes visible -- immediately if it
