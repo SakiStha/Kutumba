@@ -41,3 +41,8 @@ ai/evaluation/reports/*.json
 .venv*/
 *.bak
 *.tar.gz
+
+# Local ML training snapshots & editor backups
+apps/api/ml/backups/
+apps/api/ml/checkpoints/
+*.~*~
