@@ -1,8 +1,4 @@
-"""Provider construction and injection.
-
-The rest of the app asks for an LLMProvider / EmbeddingProvider; it never names
-Gemini. Swapping providers is a change to this module alone.
-"""
+"""Provider construction and injection."""
 
 from __future__ import annotations
 
@@ -18,7 +14,7 @@ def get_llm_provider() -> LLMProvider:
     settings = get_settings().ai
     if not settings.is_configured:
         raise AIUnavailableError()
-    from app.ai.providers.gemini import GeminiProvider  # local import keeps SDK off the hot path
+    from app.ai.providers.gemini import GeminiProvider
 
     return GeminiProvider(settings)
 
@@ -34,4 +30,7 @@ def get_embedding_provider() -> EmbeddingProvider:
 
 
 def ai_is_available() -> bool:
-    return get_settings().ai.is_configured
+    settings = get_settings().ai
+    if settings.assistant_backend == "local":
+        return True
+    return settings.is_configured

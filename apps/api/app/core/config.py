@@ -41,6 +41,10 @@ class AISettings(BaseSettings):
     ai_required: bool = Field(default=True, alias="AI_REQUIRED")
     ai_log_payloads: bool = Field(default=False, alias="AI_LOG_PAYLOADS")
 
+    # Which engine answers assistant questions. "local" uses the trained intent
+    # model and PostgreSQL only (no Gemini); "gemini" keeps the original flow.
+    assistant_backend: str = Field(default="local", alias="ASSISTANT_BACKEND")
+
     @field_validator("gemini_embedding_dim")
     @classmethod
     def _valid_dim(cls, v: int) -> int:
@@ -51,6 +55,14 @@ class AISettings(BaseSettings):
                 f"GEMINI_EMBEDDING_DIM={v} is out of range "
                 "(supported output dimensionality is 128 to 3072)"
             )
+        return v
+
+    @field_validator("assistant_backend")
+    @classmethod
+    def _valid_backend(cls, v: str) -> str:
+        v = v.strip().lower()
+        if v not in {"local", "gemini"}:
+            raise ValueError("ASSISTANT_BACKEND must be 'local' or 'gemini'")
         return v
 
     @field_validator("gemini_max_retries")

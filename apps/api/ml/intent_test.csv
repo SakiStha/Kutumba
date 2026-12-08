@@ -1,0 +1,176 @@
+text,intent
+pull up my student bio,my_profile
+what code was assigned to my account,my_profile
+am i listed as enrolled in the portal,my_profile
+show my degree program and college name,my_profile
+my personal registration details,my_profile
+where is my bed located,my_room
+what floor and room was i given,my_room
+check my allotted room info,my_room
+have i been placed in a room yet,my_room
+my room no please,my_room
+any balance left for me to pay,my_fees
+check my total paid vs charged amount,my_fees
+do i owe anything right now,my_fees
+my hostel fee due status,my_fees
+how much money do i still need to clear,my_fees
+did my leave get approved,my_leave_status
+any status change on my leave form,my_leave_status
+check my recent leave application,my_leave_status
+is my outstation request approved or pending,my_leave_status
+show my leave approvals,my_leave_status
+any progress on the issue i logged,my_complaints
+check if my ticket is fixed yet,my_complaints
+show issues submitted by me,my_complaints
+status of my room repair request,my_complaints
+have staff looked at my complaint,my_complaints
+whats cooking in the canteen tonight,mess_menu
+food schedule for monday,mess_menu
+when does breakfast start in the mess,mess_menu
+show meals for the week,mess_menu
+what will be served at lunch,mess_menu
+any recent circular posted,announcements
+show active notices on the board,announcements
+did management post any update,announcements
+read hostel notifications,announcements
+any new notice for us,announcements
+any vacant spots left in the hostel,free_beds
+how many empty beds exist right now,free_beds
+total free bed count,free_beds
+is there space available for admission,free_beds
+check current bed availability,free_beds
+which rooms are vacant and whats the rent,available_rooms
+show open rooms with monthly charges,available_rooms
+any single or double rooms free right now,available_rooms
+list rooms that still have space,available_rooms
+vacant room options and rates,available_rooms
+what percentage of the hostel is filled,staff_occupancy
+occupied vs free beds across all blocks,staff_occupancy
+current occupancy numbers,staff_occupancy
+how many beds are taken right now,staff_occupancy
+give total occupancy stats,staff_occupancy
+how many urgent tickets are open right now,staff_complaints
+summary of unresolved student issues,staff_complaints
+count of open complaints across categories,staff_complaints
+show overall complaint workload,staff_complaints
+any high priority open complaints,staff_complaints
+which leave forms need my approval,staff_pending_leave
+show unreviewed student leave requests,staff_pending_leave
+list pending outstation applications,staff_pending_leave
+who is waiting for leave signoff,staff_pending_leave
+pending approvals for student leave,staff_pending_leave
+total unpaid fees owed by all residents,staff_dues_summary
+how many accounts have overdue balances,staff_dues_summary
+aggregate hostel dues figure,staff_dues_summary
+summary of pending student payments,staff_dues_summary
+total outstanding balance across hostel,staff_dues_summary
+search resident record for Anish,staff_find_student
+look up student ID STU-104,staff_find_student
+which room is student Deepa in,staff_find_student
+find student profile matching Manoj,staff_find_student
+locate resident named Sunita,staff_find_student
+how would this issue be prioritized: ceiling fan fell down,complaint_preview
+predict label for: dirty water coming from tap,complaint_preview
+what category is this: stranger seen near girls corridor,complaint_preview
+check urgency score for: mattress is torn,complaint_preview
+what priority would you assign to: smoke coming from switchboard,complaint_preview
+where do i go to log a maintenance problem,howto_complaint
+how can a resident submit a new complaint,howto_complaint
+tell me the steps to report a broken fan,howto_complaint
+which section lets me file a complaint,howto_complaint
+how to raise a ticket in kutumba,howto_complaint
+where is the form to apply for overnight leave,howto_leave
+how can i put in a leave request,howto_leave
+steps to get permission to go home for two days,howto_leave
+how do i submit outstation dates,howto_leave
+where to apply for hostel leave,howto_leave
+what sort of things can i ask here,capabilities
+explain what this assistant does,capabilities
+what data do you have access to,capabilities
+how is this chatbot useful for students,capabilities
+list your supported functions,capabilities
+am i required to carry my id inside the hostel,policy_general
+can i give my bed to another student,policy_general
+what happens if a student breaks hostel furniture,policy_general
+general conduct expectations for residents,policy_general
+basic rules about room upkeep and noise,policy_general
+when should I return?,policy_entry_exit
+when must I be back at night?,policy_entry_exit
+What time must I be back at night?,policy_entry_exit
+can I come after 9 PM?,policy_entry_exit
+what if i arrive late after gate closing,policy_entry_exit
+do i need permission before staying out overnight,policy_leave
+what info goes into an outstation leave form,policy_leave
+who authorizes extended leave,policy_leave
+what if my return gets delayed during leave,policy_leave
+rule on leaving hostel without approval,policy_leave
+how do i apply to shift to another room,policy_room
+can two friends swap rooms informally,policy_room
+can management move me to another room for repairs,policy_room
+criteria used for assigning rooms,policy_room
+what must happen before handing over a room,policy_room
+is there a penalty for overdue hostel rent,policy_fees
+can i pay my hostel fee in installments,policy_fees
+what if my fee ledger shows a wrong amount,policy_fees
+can unpaid dues block hostel facilities,policy_fees
+do i need to save payment receipts,policy_fees
+are friends allowed inside my hostel room,policy_visitors
+can my cousin sleep over in my room,policy_visitors
+what do guests need to do at the reception desk,policy_visitors
+can guards block a visitor without ID,policy_visitors
+rules on guest entry into residential floors,policy_visitors
+are students permitted inside the kitchen area,policy_mess
+how do i complain about bad food in the mess,policy_mess
+can i ask for a special diet in the dining hall,policy_mess
+rule against wasting food in canteen,policy_mess
+how will we know if meal times change,policy_mess
+can i fix a loose socket in my room myself,policy_maintenance
+who do i escalate to if my repair isnt done,policy_maintenance
+what must be written when reporting a fault,policy_maintenance
+how fast should exposed wires be reported,policy_maintenance
+rule on unauthorized electrical repair work,policy_maintenance
+what if someone gets a contagious disease in hostel,policy_health_safety
+can i keep flammable chemicals in my room,policy_health_safety
+rule on blocking fire exits or extinguishers,policy_health_safety
+are emergency drills mandatory for residents,policy_health_safety
+who to contact during a medical emergency,policy_health_safety
+can i use an electric heater or stove in my room,policy_utilities
+rules on saving power and water in hostel,policy_utilities
+who cleans and maintains common areas,policy_utilities
+what to do if a tap is leaking water,policy_utilities
+are extra wiring extensions allowed in rooms,policy_utilities
+will i get a chance to explain before punishment,policy_discipline
+what actions can be taken for breaking rules,policy_discipline
+how are theft or harassment cases handled,policy_discipline
+can the hostel charge for damaged property,policy_discipline
+what factors decide disciplinary penalties,policy_discipline
+what do i need to return before leaving hostel permanently,policy_vacating
+is room inspection mandatory when checking out,policy_vacating
+how do i get final clearance when vacating,policy_vacating
+must all dues be paid before checkout,policy_vacating
+do i need prior notice to leave the hostel for good,policy_vacating
+how are changes to the rulebook announced,policy_amendments
+what if an issue isnt mentioned in the rules,policy_amendments
+who has authority to revise hostel policies,policy_amendments
+is this policy document final or still a draft,policy_amendments
+which rulebook edition applies to students,policy_amendments
+yo hello,greeting
+morning assistant,greeting
+hey there!,greeting
+namaste sir,greeting
+"hi, good day",greeting
+awesome thanks!,thanks
+thank u,thanks
+"got it, appreciate the help",thanks
+thanks a bunch,thanks
+"helpful, thank you",thanks
+tell me which room Sneha lives in,private_other_student
+how much money does Rohan owe,private_other_student
+can you check Anita's leave status,private_other_student
+give me the names of everyone staying in block B,private_other_student
+show student STU-009's complaints,private_other_student
+whats the temperature outside right now,out_of_scope
+crack a joke for me,out_of_scope
+can you debug my java homework,out_of_scope
+who is the president of Brazil,out_of_scope
+write a poem about mountains,out_of_scope

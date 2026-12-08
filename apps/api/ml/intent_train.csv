@@ -1,0 +1,561 @@
+text,intent
+show my student profile,my_profile
+what is my student code,my_profile
+check my profile details,my_profile
+who am I registered as,my_profile
+view my personal student info,my_profile
+what college and program are on my record,my_profile
+my profile information,my_profile
+display my student ID and status,my_profile
+am I active in the hostel system,my_profile
+my admission date and student details,my_profile
+show my account profile,my_profile
+check my student record,my_profile
+which room am I in,my_room
+what is my room number,my_room
+show my bed assignment,my_room
+where do I stay in the hostel,my_room
+check my block and floor,my_room
+my room and bed details,my_room
+do I have an assigned room,my_room
+which bed is allotted to me,my_room
+tell me my current room,my_room
+what block am I assigned to,my_room
+check my room allocation,my_room
+my hostel room info,my_room
+how much do I owe the hostel,my_fees
+what is my fee balance,my_fees
+check my pending dues,my_fees
+do I have any unpaid fees,my_fees
+show my hostel ledger balance,my_fees
+how much have I paid so far,my_fees
+my outstanding hostel fee,my_fees
+check if my fees are cleared,my_fees
+any pending payment on my account,my_fees
+what is my current due amount,my_fees
+show my fee statement summary,my_fees
+am I owing any hostel charges,my_fees
+is my leave approved yet,my_leave_status
+check my leave status,my_leave_status
+show my leave requests,my_leave_status
+was my leave application accepted,my_leave_status
+list my past and pending leaves,my_leave_status
+did the warden approve my leave,my_leave_status
+status of my outstation leave,my_leave_status
+check if my leave is still pending,my_leave_status
+view my submitted leave applications,my_leave_status
+any update on my leave request,my_leave_status
+show my leave history,my_leave_status
+is my leave rejected or approved,my_leave_status
+what is the status of my complaint,my_complaints
+check my submitted complaints,my_complaints
+has my complaint been resolved,my_complaints
+show my open complaints,my_complaints
+any update on the issue I reported,my_complaints
+list all complaints I filed,my_complaints
+is my maintenance complaint in progress,my_complaints
+view my complaint history,my_complaints
+did staff triage my complaint,my_complaints
+check my reported issues,my_complaints
+status of my hostel complaints,my_complaints
+show complaints under my account,my_complaints
+what is for dinner today,mess_menu
+show the mess menu,mess_menu
+what is served for breakfast,mess_menu
+today's lunch menu in the mess,mess_menu
+mess meal timings and food,mess_menu
+what food is on the menu this week,mess_menu
+check Sunday mess menu,mess_menu
+when is dinner served in the dining hall,mess_menu
+what are today's meals,mess_menu
+show breakfast lunch and dinner schedule,mess_menu
+mess food list for tomorrow,mess_menu
+dining menu for the hostel,mess_menu
+are there any announcements,announcements
+show latest hostel notices,announcements
+any new notice from the warden,announcements
+check active announcements,announcements
+what notices were posted recently,announcements
+any updates or circulars today,announcements
+show hostel bulletin board,announcements
+read current announcements,announcements
+is there any notice this week,announcements
+latest news and notices in the hostel,announcements
+check published announcements,announcements
+any important notices for residents,announcements
+how many beds are free right now,free_beds
+total vacant beds in the hostel,free_beds
+are there any empty beds,free_beds
+check bed vacancy count,free_beds
+how many spaces are available,free_beds
+number of vacant beds currently,free_beds
+any free beds left,free_beds
+show hostel bed availability count,free_beds
+how many beds are unoccupied,free_beds
+check vacant bed summary,free_beds
+are any beds open for new students,free_beds
+count of available beds,free_beds
+list available rooms and rates,available_rooms
+which rooms have free beds,available_rooms
+show vacant rooms with monthly rent,available_rooms
+what rooms are open and how much do they cost,available_rooms
+list rooms with vacancy,available_rooms
+available room types and prices,available_rooms
+which blocks have empty rooms,available_rooms
+show room rates for vacant rooms,available_rooms
+what rooms can be allotted right now,available_rooms
+check open rooms and monthly fee,available_rooms
+list free rooms in the hostel,available_rooms
+show available rooms and their charges,available_rooms
+show hostel occupancy summary,staff_occupancy
+what is the current occupancy rate,staff_occupancy
+how many total beds are occupied vs vacant,staff_occupancy
+overall hostel occupancy report,staff_occupancy
+percentage of beds occupied right now,staff_occupancy
+occupied bed count across the hostel,staff_occupancy
+give me the occupancy breakdown,staff_occupancy
+total capacity and current occupancy,staff_occupancy
+how full is the hostel right now,staff_occupancy
+occupancy statistics for staff,staff_occupancy
+total beds occupied today,staff_occupancy
+check overall bed occupancy,staff_occupancy
+show open and urgent complaints,staff_complaints
+how many complaints are currently open,staff_complaints
+complaint summary by priority and category,staff_complaints
+list urgent complaints needing attention,staff_complaints
+overview of all hostel complaints,staff_complaints
+how many unresolved complaints do we have,staff_complaints
+breakdown of submitted and in progress complaints,staff_complaints
+any urgent issues reported by students,staff_complaints
+staff complaint dashboard summary,staff_complaints
+count of open complaints by category,staff_complaints
+show triaged and pending complaints,staff_complaints
+what is the hostel complaint summary,staff_complaints
+list pending leave requests,staff_pending_leave
+which students are waiting for leave approval,staff_pending_leave
+show unapproved leave applications,staff_pending_leave
+who has requested leave recently,staff_pending_leave
+pending leave queue for warden,staff_pending_leave
+how many leave requests need approval,staff_pending_leave
+show leave applications awaiting decision,staff_pending_leave
+list students with pending leave,staff_pending_leave
+review pending outstation requests,staff_pending_leave
+whose leave is still pending,staff_pending_leave
+show leaves waiting for warden sign off,staff_pending_leave
+pending student leave list,staff_pending_leave
+show fee dues summary,staff_dues_summary
+how many students currently owe fees,staff_dues_summary
+total outstanding dues across the hostel,staff_dues_summary
+overall unpaid fee balance summary,staff_dues_summary
+how much money is pending from students,staff_dues_summary
+warden dues summary report,staff_dues_summary
+total unpaid NPR across all students,staff_dues_summary
+count of residents with pending dues,staff_dues_summary
+summary of hostel fee arrears,staff_dues_summary
+total outstanding student balances,staff_dues_summary
+how many residents have unpaid balances,staff_dues_summary
+check hostel-wide fee dues,staff_dues_summary
+find student Ram,staff_find_student
+search student by code STU-001,staff_find_student
+look up student Sita Sharma,staff_find_student
+which room does student Aarav stay in,staff_find_student
+find a resident named Bikash,staff_find_student
+search for student record by name,staff_find_student
+locate student with code 2026,staff_find_student
+find student Nisha in the system,staff_find_student
+look up resident details for Kiran,staff_find_student
+search student directory for Priya,staff_find_student
+find which block student Rohan is in,staff_find_student
+look up student code,staff_find_student
+what category and priority would this complaint be: water leaking from ceiling,complaint_preview
+classify this complaint: exposed electric wire sparking near bed,complaint_preview
+predict category and priority for no hot water in bathroom,complaint_preview
+how would the system classify: broken window lock in room 204,complaint_preview
+what priority is a complaint about food poisoning in mess,complaint_preview
+check category and urgency of this issue: WiFi router not working,complaint_preview
+what category would this fall under: noisy neighbors at midnight,complaint_preview
+test complaint classification: smell of gas near kitchen,complaint_preview
+what priority would this get: clogged toilet drain,complaint_preview
+classify issue: someone stole my laptop from room,complaint_preview
+predict complaint label for dirty dining tables,complaint_preview
+what category and priority for flickering tube light,complaint_preview
+how do I file a complaint,howto_complaint
+where can I submit a maintenance issue,howto_complaint
+steps to report a problem in the hostel,howto_complaint
+how to lodge a complaint in the portal,howto_complaint
+can you file a complaint for me,howto_complaint
+where do I report broken furniture,howto_complaint
+how do students raise complaints,howto_complaint
+process to submit a hostel complaint,howto_complaint
+I want to complain about my room how do I do it,howto_complaint
+guide me on filing a complaint,howto_complaint
+which page is for submitting complaints,howto_complaint
+how to register a complaint online,howto_complaint
+how do I apply for leave,howto_leave
+where can I submit a leave request,howto_leave
+steps to request overnight leave,howto_leave
+how to fill the leave application form,howto_leave
+can you submit a leave request for me,howto_leave
+how do students apply for outstation leave,howto_leave
+where is the leave portal,howto_leave
+process to request hostel leave,howto_leave
+I want to go home this weekend how do I apply,howto_leave
+guide me on applying for leave,howto_leave
+how to submit leave dates in the system,howto_leave
+how do I request permission to stay away overnight,howto_leave
+what can you do,capabilities
+how can you help me,capabilities
+what features does this assistant support,capabilities
+list things I can ask you,capabilities
+what kind of questions do you answer,capabilities
+help me understand what you can check,capabilities
+are you able to check my records and rules,capabilities
+what are your capabilities,capabilities
+what tasks can this bot perform,capabilities
+tell me what you know,capabilities
+what can I use this chat for,capabilities
+show what commands or topics you support,capabilities
+what are the general hostel regulations,policy_general
+basic rules every resident must follow,policy_general
+do residents need to carry ID cards,policy_general
+is room transfer to another student allowed without approval,policy_general
+what are the general conduct rules,policy_general
+rules about damaging hostel property,policy_general
+student responsibilities in hostel premises,policy_general
+general rules and discipline in section 1,policy_general
+are residents responsible for room cleanliness,policy_general
+what does general regulations say about ID cards,policy_general
+rules against disturbing other residents,policy_general
+overview of general hostel rules,policy_general
+what are the hostel timings,policy_entry_exit
+what is the hostel curfew,policy_entry_exit
+entry and exit policy rules,policy_entry_exit
+gate closing rules for residents,policy_entry_exit
+what happens if a resident violates entry regulations,policy_entry_exit
+is entry and exit recording mandatory,policy_entry_exit
+rules for leaving hostel premises,policy_entry_exit
+what does section 2 say about entry and exit,policy_entry_exit
+curfew rules and late entry explanation,policy_entry_exit
+are unauthorized people allowed through residential entry,policy_entry_exit
+rules about emergency exits and gate timings,policy_entry_exit
+hostel entry exit procedure,policy_entry_exit
+what is the hostel leave policy,policy_leave
+rules for overnight stay away from hostel,policy_leave
+what details are required in a leave application,policy_leave
+who approves outstation leave requests,policy_leave
+what if my return date changes during leave,policy_leave
+emergency leave procedure for students or guardians,policy_leave
+consequences of unauthorized absence from hostel,policy_leave
+do I need approval before leaving the hostel overnight,policy_leave
+extended leave approval rules,policy_leave
+section 3 leave and outstation policy,policy_leave
+rules about emergency contact in leave requests,policy_leave
+when must a student submit a leave request,policy_leave
+what is the room allocation and room change policy,policy_room
+how can I request a room change,policy_room
+can students swap beds or rooms on their own,policy_room
+on what basis are rooms allocated,policy_room
+can the administration reallocate my room for maintenance,policy_room
+rules for changing assigned room,policy_room
+what is needed in a room change request,policy_room
+handover and inspection rules before changing rooms,policy_room
+section 4 room allocation policy,policy_room
+am I allowed to exchange beds with a friend,policy_room
+how does room allotment work,policy_room
+rules about occupying assigned beds only,policy_room
+what is the hostel fee and payment policy,policy_fees
+how much is the late fee,policy_fees
+what happens if I pay fees late,policy_fees
+can I request fee payment instalments or extension,policy_fees
+where to report a discrepancy in fee records,policy_fees
+should I keep payment receipts,policy_fees
+how do outstanding dues affect hostel services,policy_fees
+section 5 fee and payment rules,policy_fees
+are refund conditions specified in the policy,policy_fees
+rules on payment deadlines and fee schedules,policy_fees
+what does the policy say about late payment charges,policy_fees
+who confirms fee amounts and exemptions,policy_fees
+what is the visitor management policy,policy_visitors
+can visitors come to my room,policy_visitors
+are guests allowed to stay overnight,policy_visitors
+where must visitors register on arrival,policy_visitors
+do visitors need to show identification,policy_visitors
+visiting schedule and restricted areas rules,policy_visitors
+who is responsible for visitor behavior,policy_visitors
+when can security refuse entry to a visitor,policy_visitors
+section 6 visitor rules,policy_visitors
+are parents or friends allowed inside residential rooms,policy_visitors
+rules for bringing guests into the hostel,policy_visitors
+overnight stay policy for visitors,policy_visitors
+what is the mess and dining policy,policy_mess
+rules for the hostel dining hall,policy_mess
+where do I report food quality or hygiene issues,policy_mess
+can students enter the mess kitchen,policy_mess
+policy on special dietary requirements,policy_mess
+rules about food wastage in the mess,policy_mess
+how are changes to meal schedules communicated,policy_mess
+section 7 mess and dining rules,policy_mess
+conduct expected in dining areas,policy_mess
+are students allowed in food preparation areas,policy_mess
+how to give feedback on mess food,policy_mess
+mess administration rules for residents,policy_mess
+what is the maintenance and complaint management policy,policy_maintenance
+am I allowed to repair electrical switches myself,policy_maintenance
+how should urgent safety hazards be reported,policy_maintenance
+what details should a maintenance complaint include,policy_maintenance
+how to escalate an unresolved complaint,policy_maintenance
+rules for reporting plumbing or furniture damage,policy_maintenance
+section 8 maintenance policy,policy_maintenance
+can residents fix electrical wiring on their own,policy_maintenance
+how are complaints classified by administration,policy_maintenance
+procedure for escalating maintenance issues to warden,policy_maintenance
+reporting water leakage near electrical equipment,policy_maintenance
+hostel policy on complaint tracking and escalation,policy_maintenance
+what is the health hygiene and safety policy,policy_health_safety
+rules about fire extinguishers and emergency exits,policy_health_safety
+what should I do in a serious health emergency,policy_health_safety
+policy on infectious illness in the hostel,policy_health_safety
+are hazardous materials prohibited in rooms,policy_health_safety
+rules on safety inspections and emergency drills,policy_health_safety
+misuse of fire alarms policy,policy_health_safety
+section 9 health and safety rules,policy_health_safety
+must students keep emergency contacts updated,policy_health_safety
+hygiene rules for rooms and shared facilities,policy_health_safety
+reporting contagious illness to administration,policy_health_safety
+fire safety and evacuation rules,policy_health_safety
+what is the electricity and water policy,policy_utilities
+are heavy electrical appliances allowed in rooms,policy_utilities
+rules about switching off lights and fans,policy_utilities
+policy on unauthorized electrical modifications,policy_utilities
+how to report water wastage or damaged equipment,policy_utilities
+responsible use of electricity and water,policy_utilities
+section 10 common facilities and utilities policy,policy_utilities
+rules for using shared hostel facilities,policy_utilities
+prohibition on unsafe electrical appliances,policy_utilities
+keeping common areas clean and usable,policy_utilities
+electricity conservation rules in rooms,policy_utilities
+water and power usage regulations,policy_utilities
+what is the disciplinary policy,policy_discipline
+what punishments or actions exist for breaking rules,policy_discipline
+how are rule violations reviewed,policy_discipline
+do students get to explain before disciplinary action,policy_discipline
+what happens in cases of harassment theft or violence,policy_discipline
+section 11 disciplinary procedures,policy_discipline
+consequences for repeated violations of hostel rules,policy_discipline
+when is a matter escalated to institutional authority,policy_discipline
+recovery of damages as disciplinary action,policy_discipline
+written notice and warning rules,policy_discipline
+how disciplinary decisions are made,policy_discipline
+policy on serious safety or property offenses,policy_discipline
+what is the vacating and hostel clearance policy,policy_vacating
+steps to leave the hostel permanently,policy_vacating
+do I need to return keys and access cards when vacating,policy_vacating
+room inspection before final clearance,policy_vacating
+how do I get a hostel clearance certificate,policy_vacating
+settling dues before vacating the hostel,policy_vacating
+section 12 vacating and clearance rules,policy_vacating
+formalities for checking out permanently,policy_vacating
+clearance confirmation process,policy_vacating
+what must be settled before leaving the hostel,policy_vacating
+returning hostel property upon checkout,policy_vacating
+notice requirement for vacating room permanently,policy_vacating
+how are hostel policies reviewed and amended,policy_amendments
+who can update the hostel rulebook,policy_amendments
+how are rule amendments communicated to students,policy_amendments
+what happens if a situation is not covered in the handbook,policy_amendments
+is this handbook a draft or approved policy,policy_amendments
+section 13 policy review and amendments,policy_amendments
+which version of the handbook must residents follow,policy_amendments
+procedure when a rule is unclear or missing,policy_amendments
+how often are hostel regulations reviewed,policy_amendments
+official channels for policy changes,policy_amendments
+referral to administration for uncovered cases,policy_amendments
+amendment rules in the hostel handbook,policy_amendments
+hello,greeting
+hi there,greeting
+good morning,greeting
+hey assistant,greeting
+namaste,greeting
+good afternoon,greeting
+hi,greeting
+good evening,greeting
+hey,greeting
+hello kutumba assistant,greeting
+greetings,greeting
+hi how are you,greeting
+thank you,thanks
+thanks a lot,thanks
+thanks for the help,thanks
+appreciate it,thanks
+thank you so much,thanks
+cheers thanks,thanks
+that helped thanks,thanks
+many thanks,thanks
+thx,thanks
+great thank you,thanks
+thanks for checking,thanks
+thank you very much,thanks
+what is Aarav's room number,private_other_student
+how much fee does Sita owe,private_other_student
+show me Rahul's complaints,private_other_student
+check if Priya's leave was approved,private_other_student
+give me Bikash's phone number and profile,private_other_student
+what is the fee balance of student STU-002,private_other_student
+tell me who stays in room 105,private_other_student
+list the names of students in block A,private_other_student
+show another student's ledger entries,private_other_student
+what leave did my roommate apply for,private_other_student
+check Nisha's personal hostel record,private_other_student
+tell me Ramesh's unpaid dues,private_other_student
+what is the weather today in Kathmandu,out_of_scope
+tell me a funny joke,out_of_scope
+solve this calculus integral for my homework,out_of_scope
+write a Python sorting algorithm,out_of_scope
+who won the World Cup final,out_of_scope
+translate this paragraph into French,out_of_scope
+give me a recipe for chicken curry,out_of_scope
+what is the capital of Australia,out_of_scope
+recommend a good sci-fi movie,out_of_scope
+help me write an essay on climate change,out_of_scope
+what is the stock price of Apple,out_of_scope
+play a trivia game with me,out_of_scope
+what is my registered student ID,my_profile
+show my enrollment details,my_profile
+my name and college in hostel records,my_profile
+check my resident profile,my_profile
+what is my allotted bed and room,my_room
+which hostel block do I live in,my_room
+show my room assignment details,my_room
+check my current room and bed,my_room
+what is my remaining fee amount,my_fees
+check my hostel fee dues,my_fees
+how much fee is unpaid on my account,my_fees
+show my total paid and due balance,my_fees
+check status of my leave request,my_leave_status
+has my leave application been reviewed,my_leave_status
+show my approved and pending leaves,my_leave_status
+is my leave still waiting for approval,my_leave_status
+track my filed complaints,my_complaints
+what happened to the complaint I raised,my_complaints
+show status of my maintenance tickets,my_complaints
+check my open and resolved complaints,my_complaints
+what is the dining menu today,mess_menu
+show hostel mess food timings,mess_menu
+what meal is served tonight,mess_menu
+check weekly mess menu,mess_menu
+show hostel announcements and notices,announcements
+are there any new circulars,announcements
+check latest updates from administration,announcements
+any notices published for students,announcements
+how many vacant beds are open,free_beds
+check available bed count in hostel,free_beds
+are there free beds available,free_beds
+total empty beds right now,free_beds
+show vacant rooms and monthly rates,available_rooms
+which rooms have available beds and prices,available_rooms
+list open rooms with rent details,available_rooms
+check available rooms and charges,available_rooms
+hostel occupancy rate and bed counts,staff_occupancy
+how many beds are occupied right now,staff_occupancy
+show total vs occupied beds summary,staff_occupancy
+occupancy statistics across blocks,staff_occupancy
+summary of open and urgent complaints,staff_complaints
+how many unresolved student complaints exist,staff_complaints
+show complaint counts by priority,staff_complaints
+list urgent open maintenance complaints,staff_complaints
+show pending leave requests for approval,staff_pending_leave
+which students have pending leave applications,staff_pending_leave
+list leave requests awaiting warden action,staff_pending_leave
+pending leave queue summary,staff_pending_leave
+hostel-wide fee dues summary,staff_dues_summary
+total unpaid fees across residents,staff_dues_summary
+how many students have outstanding dues,staff_dues_summary
+overall pending fee arrears,staff_dues_summary
+find student by name or code,staff_find_student
+look up student profile in directory,staff_find_student
+search for resident by student code,staff_find_student
+which room is assigned to student,staff_find_student
+what category and priority would this complaint be: broken tap in washroom,complaint_preview
+classify this complaint: short circuit in hallway,complaint_preview
+predict category and priority for: loud noise every night,complaint_preview
+what priority would this complaint get: roof leaking water,complaint_preview
+how do I submit a complaint in the portal,howto_complaint
+steps to file a hostel maintenance complaint,howto_complaint
+where can students report a problem,howto_complaint
+how to lodge a new complaint,howto_complaint
+how do I submit a leave application,howto_leave
+steps to apply for hostel leave,howto_leave
+where can students request overnight leave,howto_leave
+how to file a leave request online,howto_leave
+what can you help me with,capabilities
+what questions can I ask this assistant,capabilities
+what are you able to do,capabilities
+show what this assistant supports,capabilities
+what are the general rules of the hostel,policy_general
+rules on student ID cards and discipline,policy_general
+general conduct and cleanliness regulations,policy_general
+basic hostel rules for residents,policy_general
+what is the return deadline at night,policy_entry_exit
+night entry and late return rules,policy_entry_exit
+evening reporting time for hostel residents,policy_entry_exit
+rules about returning late at night,policy_entry_exit
+what is the outstation and overnight leave policy,policy_leave
+rules for applying for leave before departure,policy_leave
+who approves leave requests in the policy,policy_leave
+leave policy requirements and emergency leave,policy_leave
+what is the policy for room allocation and room change,policy_room
+rules on requesting a room transfer,policy_room
+can students exchange rooms without permission,policy_room
+room change approval and handover rules,policy_room
+what is the policy on hostel fees and late payment,policy_fees
+rules about payment deadlines and fee receipts,policy_fees
+late fee charges and instalment policy,policy_fees
+consequences of unpaid hostel dues in policy,policy_fees
+what are the rules for visitors and guests,policy_visitors
+can visitors enter resident rooms or stay overnight,policy_visitors
+visitor registration and ID rules at reception,policy_visitors
+hostel policy on guests and visiting hours,policy_visitors
+what are the mess and dining hall rules,policy_mess
+policy on kitchen access and food complaints,policy_mess
+rules on meal schedules and food wastage,policy_mess
+dining conduct and special diet policy,policy_mess
+what is the policy on maintenance and repairs,policy_maintenance
+rules on reporting electrical or plumbing faults,policy_maintenance
+can students do their own electrical repairs,policy_maintenance
+how to escalate unresolved maintenance complaints,policy_maintenance
+what is the health and fire safety policy,policy_health_safety
+rules on medical emergencies and infectious illness,policy_health_safety
+prohibition on hazardous materials and blocking exits,policy_health_safety
+safety drills and emergency contact rules,policy_health_safety
+what is the policy on electricity water and appliances,policy_utilities
+rules on heaters electrical modifications and power saving,policy_utilities
+responsible use of water and common facilities,policy_utilities
+reporting damaged utility equipment,policy_utilities
+what is the disciplinary action policy,policy_discipline
+how are rule violations and misconduct handled,policy_discipline
+escalation of harassment theft or property damage,policy_discipline
+disciplinary review and explanation process,policy_discipline
+what is the policy for vacating the hostel,policy_vacating
+clearance process and returning keys at checkout,policy_vacating
+settling dues and room inspection before leaving,policy_vacating
+permanent checkout and clearance rules,policy_vacating
+what is the policy on rulebook amendments,policy_amendments
+how are policy updates communicated,policy_amendments
+what happens when a case is not covered in the rules,policy_amendments
+draft status and official policy review rules,policy_amendments
+hello there,greeting
+hi assistant,greeting
+good morning to you,greeting
+hey namaste,greeting
+thanks very much,thanks
+thank you for helping,thanks
+appreciate your help,thanks
+thanks a lot for the info,thanks
+check another student's room or fees,private_other_student
+what is my friend's fee balance,private_other_student
+tell me who lives in another room,private_other_student
+show another resident's leave or complaints,private_other_student
+tell me about world history,out_of_scope
+what is the weather forecast,out_of_scope
+help me solve a math equation,out_of_scope
+write a story or poem,out_of_scope

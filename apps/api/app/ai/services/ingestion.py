@@ -16,6 +16,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.ai.providers.base import DocumentUnderstandingProvider
 from app.ai.services.chunking import chunk_text
 from app.ai.services.embeddings import EmbeddingService
+from app.core.config import get_settings
 from app.core.logging import get_logger
 from app.models.document import ChunkEmbedding, Document, DocumentChunk
 from app.models.enums import DocumentStatus
@@ -36,6 +37,9 @@ class IngestionService:
     ) -> None:
         self._embeddings = embeddings
         self._reader = document_reader
+        # In "local" mode no Gemini is used: scanned pages are not sent to the
+        # multimodal model, and chunks are indexed for keyword search only.
+        self._keyword_only = get_settings().ai.assistant_backend == "local"
 
     async def _extract_pages(self, document: Document, content: bytes) -> list[tuple[int, str]]:
         """Return [(page_number, text)]. Non-PDF formats are a single page."""
@@ -57,7 +61,7 @@ class IngestionService:
                 scanned.append(index)
             pages.append((index, text))
 
-        if scanned and self._reader is not None:
+        if scanned and self._reader is not None and not self._keyword_only:
             log.info(
                 "pages_need_multimodal_extraction",
                 document_id=str(document.id),
@@ -147,8 +151,15 @@ class IngestionService:
             await session.flush()
             chunk_ids = [row.id for row in rows]
 
-            embedded = await self._embeddings.embed_chunks(
-                session=session, chunk_ids=chunk_ids, user_id=user_id
+            # Keyword-only mode (assistant_backend=local): chunk text is searchable
+            # through the generated tsv column, so no embeddings are created and
+            # no external AI service is called.
+            embedded = (
+                0
+                if self._keyword_only
+                else await self._embeddings.embed_chunks(
+                    session=session, chunk_ids=chunk_ids, user_id=user_id
+                )
             )
 
             # A document with chunks but no vectors is invisible to retrieval.
@@ -160,7 +171,7 @@ class IngestionService:
                     )
                 )
             ).scalar_one()
-            if not total_vectors:
+            if not total_vectors and not self._keyword_only:
                 raise ValueError(f"Indexing produced {len(chunk_ids)} chunks but no embeddings.")
 
             document.status = DocumentStatus.INDEXED

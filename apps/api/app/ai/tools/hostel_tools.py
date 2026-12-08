@@ -354,17 +354,26 @@ async def search_hostel_documents(ctx: ToolContext, args: dict[str, Any]) -> dic
     if not query:
         return {"error": "bad_argument", "message": "A query is required."}
 
-    from app.ai.providers.registry import get_embedding_provider
-    from app.ai.services.embeddings import EmbeddingService
     from app.ai.services.retrieval import RetrievalService
+    from app.core.config import get_settings
 
-    embeddings = EmbeddingService(get_embedding_provider())
-    vector = await embeddings.embed_query(
-        session=ctx.session, text=query, user_id=ctx.principal.user_id
-    )
-    chunks = await RetrievalService(embedding_model=embeddings.model_name).retrieve(
-        session=ctx.session, query=query, query_vector=vector, top_k=5
-    )
+    local = get_settings().ai.assistant_backend == "local"
+    if local:
+        # Keyword search over the document text: no embeddings, no external AI.
+        chunks = await RetrievalService(embedding_model="keyword").retrieve_lexical(
+            session=ctx.session, query=query, top_k=5
+        )
+    else:
+        from app.ai.providers.registry import get_embedding_provider
+        from app.ai.services.embeddings import EmbeddingService
+
+        embeddings = EmbeddingService(get_embedding_provider())
+        vector = await embeddings.embed_query(
+            session=ctx.session, text=query, user_id=ctx.principal.user_id
+        )
+        chunks = await RetrievalService(embedding_model=embeddings.model_name).retrieve(
+            session=ctx.session, query=query, query_vector=vector, top_k=5
+        )
     if not chunks:
         return {
             "found": False,
@@ -379,6 +388,7 @@ async def search_hostel_documents(ctx: ToolContext, args: dict[str, Any]) -> dic
                 "page_number": c.page_number,
                 "section": c.section_path,
                 "text": c.text,
+                **({"keyword_match": round(c.score, 2)} if local else {}),
             }
             for c in chunks
         ],
