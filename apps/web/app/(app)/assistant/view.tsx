@@ -29,6 +29,12 @@ const LOOKUPS: Record<string, string> = {
   get_mess_information: "Mess menu",
   search_announcements: "Notices",
   get_occupancy_summary: "Occupancy",
+  get_vacancy_summary: "Vacancy summary",
+  list_available_rooms: "Available rooms",
+  get_complaint_summary: "Complaint summary",
+  list_pending_leave: "Pending leave",
+  get_dues_summary: "Dues summary",
+  find_student: "Student lookup",
   search_hostel_documents: "Hostel documents",
 };
 
@@ -42,6 +48,69 @@ const SUGGESTIONS: Record<Mode, { resident: string[]; office: string[] }> = {
     office: ["What does the fee policy say about late payment?", "What are the visiting hours?", "What is the leave policy?"],
   },
 };
+
+function renderInline(line: string) {
+  const parts = line.split(/(\*\*[^*]+\*\*)/g);
+  return parts.map((part, i) =>
+    part.startsWith("**") && part.endsWith("**") ? (
+      <strong key={i} className="font-semibold text-snow">
+        {part.slice(2, -2)}
+      </strong>
+    ) : (
+      part
+    )
+  );
+}
+
+function FormattedText({ text }: { text: string }) {
+  const lines = text.split(/\r?\n/);
+  const blocks: React.ReactNode[] = [];
+  let listItems: { ordered: boolean; content: string }[] = [];
+
+  const flushList = (keyBase: number) => {
+    if (listItems.length === 0) return;
+    const ordered = listItems[0].ordered;
+    const TagName = ordered ? "ol" : "ul";
+    blocks.push(
+      <TagName
+        key={`list-${keyBase}`}
+        className={`my-2 space-y-1 pl-5 text-body text-snow ${ordered ? "list-decimal" : "list-disc"}`}
+      >
+        {listItems.map((item, idx) => (
+          <li key={idx}>{renderInline(item.content)}</li>
+        ))}
+      </TagName>
+    );
+    listItems = [];
+  };
+
+  lines.forEach((rawLine, idx) => {
+    const line = rawLine.trim();
+    if (!line) {
+      flushList(idx);
+      return;
+    }
+    const bulletMatch = line.match(/^[-*]\s+(.*)$/);
+    const numMatch = line.match(/^\d+\.\s+(.*)$/);
+    if (bulletMatch) {
+      if (listItems.length > 0 && listItems[0].ordered) flushList(idx);
+      listItems.push({ ordered: false, content: bulletMatch[1] });
+    } else if (numMatch) {
+      if (listItems.length > 0 && !listItems[0].ordered) flushList(idx);
+      listItems.push({ ordered: true, content: numMatch[1] });
+    } else {
+      flushList(idx);
+      blocks.push(
+        <p key={`p-${idx}`} className="text-body text-snow [&:not(:first-child)]:mt-2">
+          {renderInline(line)}
+        </p>
+      );
+    }
+  });
+  flushList(lines.length);
+
+  return <div>{blocks}</div>;
+}
 
 function explain(error: unknown): string {
   if (error instanceof ApiError && error.status === 503) {
@@ -66,7 +135,7 @@ function Answer({ turn }: { turn: Turn }) {
     const lookups = Array.from(new Set(turn.reply.tool_calls.map((c) => LOOKUPS[String(c.name)] ?? String(c.name))));
     return (
       <div>
-        <p className="whitespace-pre-wrap text-body text-snow">{turn.reply.text}</p>
+        <FormattedText text={turn.reply.text} />
         {lookups.length > 0 && (
           <p className="mt-3 flex flex-wrap items-center gap-2 text-small text-stone">
             Checked
@@ -84,7 +153,7 @@ function Answer({ turn }: { turn: Turn }) {
         <StatusPill tone={turn.rag.grounded ? "success" : "neutral"} className="mb-3">
           {turn.rag.grounded ? "From the hostel's documents" : "Not found in the documents"}
         </StatusPill>
-        <p className="whitespace-pre-wrap text-body text-snow">{turn.rag.answer}</p>
+        <FormattedText text={turn.rag.answer} />
         {turn.rag.citations.length > 0 && (
           <ul className="mt-4 space-y-1.5 border-t border-hairline pt-3">
             {turn.rag.citations.map((c, i) => (

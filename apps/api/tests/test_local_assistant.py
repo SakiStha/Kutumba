@@ -18,6 +18,50 @@ from app.models.enums import UserRole
 from app.models.user import Student, User
 
 
+@pytest_asyncio.fixture(autouse=True)
+async def _ensure_handbook_seeded(db_session: AsyncSession) -> None:
+    """Ensure the draft hostel handbook is ingested in hostel_test even after integration DB resets."""
+    import hashlib
+    from pathlib import Path
+    from sqlalchemy import func
+    from app.ai.services.embeddings import EmbeddingService
+    from app.ai.services.ingestion import IngestionService
+    from app.models.document import Document, DocumentChunk
+    from app.models.enums import DocumentStatus, DocumentType
+
+    existing_chunks = (await db_session.execute(select(func.count(DocumentChunk.id)))).scalar_one()
+    if existing_chunks > 0:
+        return
+
+    md_files = sorted(Path("storage/documents").glob("*.md"))
+    if not md_files:
+        return
+    md_path = md_files[0]
+    raw = md_path.read_bytes()
+    sha = hashlib.sha256(raw).hexdigest()
+
+    doc = (await db_session.execute(select(Document).where(Document.sha256 == sha))).scalar_one_or_none()
+    if doc is None:
+        doc = Document(
+            title="Draft handbook",
+            filename=md_path.name,
+            storage_uri=str(md_path),
+            mime_type="text/markdown",
+            size_bytes=len(raw),
+            sha256=sha,
+            doc_type=next(iter(DocumentType)),
+            language="en",
+            version=1,
+            status=DocumentStatus.UPLOADED,
+        )
+        db_session.add(doc)
+        await db_session.flush()
+
+    svc = IngestionService(embeddings=None)  # type: ignore[arg-type]
+    await svc.ingest(session=db_session, document=doc, content=raw)
+    await db_session.commit()
+
+
 @pytest_asyncio.fixture
 async def db_session() -> AsyncGenerator[AsyncSession, None]:
     agen = get_session()
@@ -278,3 +322,78 @@ async def test_assistant_http_endpoints(
             assert "5. Hostel Fee and Payment Policy" in d3["answer"]
     finally:
         app.dependency_overrides.clear()
+
+
+
+# ---------------------------------------------------------------------------
+# 6. Regression Tests: Preserved Baseline + All 9 Student Live-Record Intents
+# ---------------------------------------------------------------------------
+
+
+@pytest.mark.parametrize(
+    ("query", "expected_intent"),
+    [
+        # Existing working baseline & boundaries (must never regress)
+        ("how can i complain about the food quality", "howto_complaint"),
+        ("How can I apply for leave?", "howto_leave"),
+        ("What are the general hostel rules?", "policy_general"),
+        ("Can visitors come to my room?", "policy_visitors"),
+        ("Can I leave the hostel without approval?", "policy_leave"),
+        ("What happens if I pay my fees late?", "policy_fees"),
+        ("when should I return?", "policy_entry_exit"),
+        ("can I come after 9 PM?", "policy_entry_exit"),
+        # Newly covered student live-record phrasings
+        ("What is my phone number?", "my_profile"),
+        ("Which course am I studying?", "my_profile"),
+        ("What is my registration number?", "my_profile"),
+        ("Who is my roommate?", "my_room"),
+        ("Can I see my accommodation details?", "my_room"),
+        ("Show my fee payment history.", "my_fees"),
+        ("When is my next fee payment due?", "my_fees"),
+        ("How many leave requests have I submitted?", "my_leave_status"),
+        ("When am I expected to return from my approved leave?", "my_leave_status"),
+        ("Which complaints are still pending?", "my_complaints"),
+        ("How many complaints have I submitted?", "my_complaints"),
+        ("Can I check the mess schedule?", "mess_menu"),
+        ("Show recent notifications.", "announcements"),
+        ("Is there a fee payment announcement?", "announcements"),
+        ("Are all hostel beds occupied?", "free_beds"),
+        ("How many beds are currently occupied?", "free_beds"),
+        ("Give me the hostel vacancy summary.", "free_beds"),
+        ("Are there any empty rooms?", "available_rooms"),
+        ("Is there any available room in Block B?", "available_rooms"),
+        ("Can I check room availability?", "available_rooms"),
+    ],
+)
+def test_preserved_and_expanded_intent_routing(query: str, expected_intent: str) -> None:
+    from app.ai.services.local_assistant import _refine_student_live_intent
+    pred = predict_intent(query)
+    resolved = _refine_student_live_intent(query, pred.intent)
+    assert resolved == expected_intent
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize(
+    ("query", "expected_tool"),
+    [
+        ("Which course am I studying?", "get_student_profile"),
+        ("Who is my roommate?", "get_room_assignment"),
+        ("Show my fee payment history.", "get_fee_balance"),
+        ("How many leave requests have I submitted?", "get_leave_requests"),
+        ("Which complaints are still pending?", "get_complaint_status"),
+        ("Can I check the mess schedule?", "get_mess_information"),
+        ("Show recent notifications.", "search_announcements"),
+        ("Are all hostel beds occupied?", "get_vacancy_summary"),
+        ("Is there any available room in Block B?", "list_available_rooms"),
+    ],
+)
+async def test_all_nine_student_live_record_tools(
+    db_session: AsyncSession,
+    student_principal: Principal,
+    query: str,
+    expected_tool: str,
+) -> None:
+    svc = LocalAssistantService()
+    turn = await svc.respond(session=db_session, principal=student_principal, message=query)
+    assert [t["name"] for t in turn.tool_calls] == [expected_tool]
+    assert turn.citations == []

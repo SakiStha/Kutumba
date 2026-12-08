@@ -21,12 +21,19 @@ MODEL_PATH = Path(__file__).resolve().parents[3] / "ml" / "models" / "intent_mod
 # leave, complaints, or who lives in a room.
 _OTHER_PERSON_PRIVACY = re.compile(
     r"\b("
-    r"(who (stays|lives|is) in room)|"
+    r"(who (?:stays?|lives?|is|are)\b[^?\n]*?\b(?:single\s+room|which\s+block|which\s+room|block\s+[a-z0-9]+|room\s+[a-z0-9-]+))|"
+    r"(who (?:have|has|are)\s+roommat\w*)|"
+    r"(which\s+students?\s+(?:are\s+)?sharing\s+rooms?)|"
+    r"(which\s+rooms?\s+have\s+(?:only\s+)?(?:one|1)\s+occupant(?:s)?)|"
+    r"(name(?:s)?\s+of\s+(?:all\s+)?students(?:\s+in\s+(?:the\s+)?hostel)?)|"
+    r"(which\s+college\s+(?:does|is)\s+[A-Za-z][A-Za-z .\'-]{1,40}(?:\s+study(?:ing)?|\s+in)?)|"
     r"(list|names? of) (the )?(students|residents) in|"
     r"(roommate|another student|other student|friend)'?s?\s+(room|bed|fee|fees|dues|balance|leave|complaint|profile|record)|"
     r"(show|check|tell me|what is|how much)\s+(?:me\s+)?[A-Z][a-z]{2,15}'s\s+(room|bed|fee|fees|dues|balance|leave|complaint|profile|phone)|"
     r"(how much (?:money )?does\s+[A-Z][a-z]{2,15}\s+owe)|"
     r"(which room (?:does|is)\s+[A-Z][a-z]{2,15})|"
+    r"(who\s+(?:is|are)\s+(?:the\s+)?roommate(?:s)?\s+of\s+[A-Za-z][A-Za-z .\'-]{1,40})|"
+    r"((?:details|info|information|profile|record)\s+(?:of|on|for|about)\s+[A-Za-z][A-Za-z .\'-]{1,40})|"
     r"(stu-\d+'?s?\s+(fee|fees|dues|balance|leave|complaint|room|profile))"
     r")\b",
     re.IGNORECASE,
@@ -60,7 +67,10 @@ _BORDERLINE_DOMAIN_CUES: list[tuple[str, re.Pattern[str]]] = [
     ),
     (
         "policy_leave",
-        re.compile(r"\b(outstation|overnight leave|staying out overnight|leave policy)\b", re.IGNORECASE),
+        re.compile(
+            r"\b(outstation|overnight leave|staying out overnight|leave policy|leave the hostel|without approval)\b",
+            re.IGNORECASE,
+        ),
     ),
     (
         "policy_room",

@@ -68,6 +68,8 @@ async def get_student_profile(ctx: ToolContext, args: dict[str, Any]) -> dict[st
     return {
         "student_code": student.student_code,
         "full_name": user.full_name,
+        "email": user.email,
+        "phone": user.phone,
         "college": student.college,
         "program": student.program,
         "status": student.status.value,
@@ -97,6 +99,20 @@ async def get_room_assignment(ctx: ToolContext, args: dict[str, Any]) -> dict[st
     if row is None:
         return {"assigned": False, "message": "No active room assignment."}
     assignment, bed, room, block = row
+    mate_rows = (
+        await ctx.session.execute(
+            select(User.full_name, Bed.bed_label)
+            .join(Student, Student.user_id == User.id)
+            .join(BedAssignment, BedAssignment.student_id == Student.id)
+            .join(Bed, Bed.id == BedAssignment.bed_id)
+            .where(
+                Bed.room_id == room.id,
+                BedAssignment.status == AssignmentStatus.ACTIVE,
+                BedAssignment.student_id != sid,
+            )
+            .order_by(Bed.bed_label)
+        )
+    ).all()
     return {
         "assigned": True,
         "block": block.name,
@@ -105,6 +121,7 @@ async def get_room_assignment(ctx: ToolContext, args: dict[str, Any]) -> dict[st
         "bed_label": bed.bed_label,
         "room_type": room.room_type.value,
         "since": assignment.from_date.isoformat(),
+        "roommates": [f"{m[0]} (Bed {m[1]})" for m in mate_rows],
     }
 
 
@@ -137,11 +154,34 @@ async def get_fee_balance(ctx: ToolContext, args: dict[str, Any]) -> dict[str, A
         )
     ).one()
     charged, paid = row.d or 0, row.c or 0
+    recent_rows = (
+        (
+            await ctx.session.execute(
+                select(StudentLedgerEntry)
+                .where(StudentLedgerEntry.student_id == sid)
+                .order_by(StudentLedgerEntry.occurred_at.desc(), StudentLedgerEntry.created_at.desc())
+                .limit(5)
+            )
+        )
+        .scalars()
+        .all()
+    )
     return {
         "currency": "NPR",
         "total_charged": str(charged),
         "total_paid": str(paid),
         "outstanding_balance": str(charged - paid),
+        "recent_entries": [
+            {
+                "type": e.entry_type.value,
+                "amount_npr": str(e.amount_npr),
+                "description": e.description or "",
+                "date": (e.occurred_at or e.created_at).date().isoformat()
+                if (e.occurred_at or e.created_at)
+                else None,
+            }
+            for e in recent_rows
+        ],
         "as_of": datetime.now(UTC).isoformat(),
     }
 

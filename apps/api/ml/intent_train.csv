@@ -559,3 +559,41 @@ tell me about world history,out_of_scope
 what is the weather forecast,out_of_scope
 help me solve a math equation,out_of_scope
 write a story or poem,out_of_scope
+"Who has overdue hostel fees?",staff_dues_summary
+"Show students with overdue fees",staff_dues_summary
+"List overdue hostel dues",staff_dues_summary
+"Which students have unpaid hostel fees?",staff_dues_summary
+"Show fee defaulters",staff_dues_summary
+"Do I have any overdue hostel fees?",my_fees
+"How many days of leave can I take?",policy_leave
+"What should I do if I want to extend my leave?",policy_leave
+"What happens if I break hostel rules?",policy_discipline
+"What are the penalties for breaking hostel rules?",policy_discipline
+"how can i complain about the food quality",howto_complaint
+"how do i report bad food in the mess",howto_complaint
+"where can i submit a complaint about mess food",howto_complaint
+"how to file a complaint about wifi or water issue",howto_complaint
+"steps to lodge a complaint about room cleanliness",howto_complaint
+"i have an issue with food quality how do i complain",howto_complaint
+What is my phone number?,my_profile
+Which course am I studying?,my_profile
+What is my registration number?,my_profile
+Who is my roommate?,my_room
+Can I see my accommodation details?,my_room
+What is my current hostel accommodation?,my_room
+Show my fee payment history.,my_fees
+When is my next fee payment due?,my_fees
+Show my payment details.,my_fees
+How many leave requests have I submitted?,my_leave_status
+When am I expected to return from my approved leave?,my_leave_status
+Which complaints are still pending?,my_complaints
+How many complaints have I submitted?,my_complaints
+Can I check the mess schedule?,mess_menu
+Show recent notifications.,announcements
+Is there a fee payment announcement?,announcements
+Are all hostel beds occupied?,free_beds
+How many beds are currently occupied?,free_beds
+Give me the hostel vacancy summary.,free_beds
+Are there any empty rooms?,available_rooms
+Is there any available room in Block B?,available_rooms
+Can I check room availability?,available_rooms

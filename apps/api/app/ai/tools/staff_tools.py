@@ -340,6 +340,7 @@ async def find_student(ctx: ToolContext, args: dict[str, Any]) -> dict[str, Any]
             select(
                 Student.student_code,
                 User.full_name,
+                User.email,
                 Student.status,
                 Student.college,
                 Block.name,
@@ -376,11 +377,105 @@ async def find_student(ctx: ToolContext, args: dict[str, Any]) -> dict[str, Any]
             {
                 "student_code": r[0],
                 "full_name": r[1],
-                "status": r[2].value,
-                "college": r[3],
-                "block": r[4],
-                "room_number": r[5],
+                "email": r[2],
+                "status": r[3].value,
+                "college": r[4],
+                "block": r[5],
+                "room_number": r[6],
             }
             for r in shown
         ],
+    }
+
+
+@registry.register(
+    name="list_student_bed_assignments",
+    description=(
+        "List students along with their assigned block, room number, bed label, and roommates. "
+        "Restricted to warden and super_admin."
+    ),
+    parameters={
+        "type": "object",
+        "properties": {
+            "query": {"type": "string", "description": "Optional student name or code filter."},
+            "room_type": {"type": "string", "description": "Optional room type filter (SINGLE, DOUBLE, TRIPLE)."},
+            "block": {"type": "string", "description": "Optional block name filter."},
+            "room_number": {"type": "string", "description": "Optional room number filter."},
+        },
+    },
+    allowed_roles=ALL_ROLES,
+)
+async def list_student_bed_assignments(ctx: ToolContext, args: dict[str, Any]) -> dict[str, Any]:
+    role_val = str(getattr(ctx.principal.role, "value", ctx.principal.role)).strip().lower()
+    if ctx.principal.role not in NAME_VIEWERS and role_val not in {"warden", "super_admin"}:
+        return {"error": "forbidden", "message": "Only hostel staff can view student bed assignments."}
+    query = str(args.get("query") or "").strip().lower()
+    room_type_filter = str(args.get("room_type") or "").strip().upper()
+    block_filter = str(args.get("block") or "").strip().lower()
+    room_number_filter = str(args.get("room_number") or "").strip().lower()
+    stmt = (
+        select(
+            Student.id,
+            Student.student_code,
+            User.full_name,
+            User.email,
+            Student.status,
+            Block.name,
+            Room.id,
+            Room.room_number,
+            Bed.bed_label,
+            Room.room_type,
+        )
+        .select_from(Student)
+        .join(User, User.id == Student.user_id)
+        .outerjoin(
+            BedAssignment,
+            and_(
+                BedAssignment.student_id == Student.id,
+                BedAssignment.status == AssignmentStatus.ACTIVE,
+            ),
+        )
+        .outerjoin(Bed, Bed.id == BedAssignment.bed_id)
+        .outerjoin(Room, Room.id == Bed.room_id)
+        .outerjoin(Block, Block.id == Room.block_id)
+        .order_by(User.full_name)
+    )
+    rows = (await ctx.session.execute(stmt)).all()
+
+    by_room: dict[Any, list[str]] = {}
+    for r in rows:
+        if r[6] is not None:
+            by_room.setdefault(r[6], []).append(f"{r[2]} ({r[1]})")
+
+    results = []
+    for r in rows:
+        r_type_val = r[9].value.upper() if r[9] is not None else ""
+        r_block_val = (r[5] or "").lower()
+        r_room_val = str(r[7] or "").lower()
+        if query and query not in r[2].lower() and query not in r[1].lower():
+            continue
+        if room_type_filter and r_type_val != room_type_filter:
+            continue
+        if block_filter and block_filter not in r_block_val:
+            continue
+        if room_number_filter and r_room_val != room_number_filter:
+            continue
+        roommates = [name for name in by_room.get(r[6], []) if name != f"{r[2]} ({r[1]})"]
+        results.append(
+            {
+                "student_code": r[1],
+                "full_name": r[2],
+                "email": r[3],
+                "status": r[4].value,
+                "block": r[5],
+                "room_number": r[7],
+                "bed_label": r[8],
+                "room_type": r_type_val or None,
+                "roommates": roommates,
+            }
+        )
+
+    return {
+        "count": len(results),
+        "students": results[:50],
     }
